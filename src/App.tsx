@@ -10,6 +10,7 @@ import { RevealButton, DiscussionTimer, FinalReveal, GameMark } from './RoundCon
 import { loadCollection, saveCollection, recordCompleted } from './game/collection'
 import { CollectionPanel, RoundFeedback, StatsPanel } from './CollectionPanel'
 import { playSound } from './sound'
+import HiddenPairs, { MAX_PAIR_PLAYERS } from './hidden-pairs/HiddenPairs'
 
 const MIN_PLAYERS = 3
 const MAX_NAME_LENGTH = 40
@@ -44,6 +45,7 @@ type GameState =
 export default function App() {
   const [players, setPlayers] = useState<string[]>(loadPlayers)
   const [name, setName] = useState('')
+  const [hiddenPairsActive, setHiddenPairsActive] = useState(false)
   const [error, setError] = useState('')
   const inputRef = useRef<HTMLInputElement>(null)
   const [game, setGame] = useState<GameState>({ phase: 'setup' })
@@ -174,6 +176,8 @@ export default function App() {
         : { phase: 'playing', round: current.round }
     })
   }
+
+  if (hiddenPairsActive) return <HiddenPairs players={players} holdToReveal={settings.holdToReveal} timerSeconds={settings.timerSeconds} reduceMotion={settings.reduceMotion} onExit={() => setHiddenPairsActive(false)} />
 
   if (game.phase === 'handoff' || game.phase === 'card') {
     const { round, playerIndex } = game
@@ -342,6 +346,11 @@ export default function App() {
               ? 'Adicione mais 1 jogador.'
               : `Adicione mais ${missingPlayers} jogadores.`}
         </p>
+      </section>
+      <section className="panel">
+        <h2>Duplas Secretas · Experimental</h2>
+        <p className="muted">Encontre seu parceiro e descubra os impostores. De 3 a 14 jogadores.</p>
+        <button type="button" className="primary full-width" disabled={players.length < 3 || players.length > MAX_PAIR_PLAYERS} onClick={() => setHiddenPairsActive(true)}>Jogar Duplas Secretas</button>
       </section>
       <CategoriesPanel settings={settings} onChange={setSettings} />
       <SettingsPanel settings={settings} collection={collection} onChange={setSettings} />
