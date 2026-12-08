@@ -382,5 +382,3626 @@
       "Tradição",
       "Decoração"
     ]
+  },
+  {
+    "theme": "Raças de cachorro",
+    "words": [
+      "Poodle",
+      "Labrador",
+      "Beagle",
+      "Pastor alemão",
+      "Bulldog",
+      "Golden retriever"
+    ],
+    "hints": [
+      "Coleira",
+      "Latido",
+      "Passeio",
+      "Focinho"
+    ]
+  },
+  {
+    "theme": "Animais de fazenda",
+    "words": [
+      "Vaca",
+      "Cavalo",
+      "Porco",
+      "Cabra",
+      "Ovelha",
+      "Burro"
+    ],
+    "hints": [
+      "Curral",
+      "Fazenda",
+      "Criação",
+      "Ração"
+    ]
+  },
+  {
+    "theme": "Animais da savana",
+    "words": [
+      "Elefante",
+      "Girafa",
+      "Zebra",
+      "Rinoceronte",
+      "Hipopótamo",
+      "Antílope"
+    ],
+    "hints": [
+      "África",
+      "Safari",
+      "Planície",
+      "Manada"
+    ]
+  },
+  {
+    "theme": "Primatas",
+    "words": [
+      "Gorila",
+      "Chimpanzé",
+      "Orangotango",
+      "Babuíno",
+      "Gibão",
+      "Macaco-prego"
+    ],
+    "hints": [
+      "Floresta",
+      "Galhos",
+      "Mãos",
+      "Bando"
+    ]
+  },
+  {
+    "theme": "Répteis",
+    "words": [
+      "Cobra",
+      "Lagarto",
+      "Iguana",
+      "Camaleão",
+      "Jacaré",
+      "Tartaruga"
+    ],
+    "hints": [
+      "Escamas",
+      "Ovos",
+      "Sol",
+      "Cauda"
+    ]
+  },
+  {
+    "theme": "Insetos voadores",
+    "words": [
+      "Mosca",
+      "Mosquito",
+      "Vespa",
+      "Abelha",
+      "Borboleta",
+      "Libélula"
+    ],
+    "hints": [
+      "Asas",
+      "Voo",
+      "Antenas",
+      "Jardim"
+    ]
+  },
+  {
+    "theme": "Crustáceos",
+    "words": [
+      "Caranguejo",
+      "Siri",
+      "Lagosta",
+      "Camarão",
+      "Lagostim",
+      "Craca"
+    ],
+    "hints": [
+      "Casco",
+      "Mar",
+      "Muda",
+      "Patas"
+    ]
+  },
+  {
+    "theme": "Moluscos",
+    "words": [
+      "Polvo",
+      "Lula",
+      "Ostra",
+      "Mexilhão",
+      "Caracol",
+      "Vieira"
+    ],
+    "hints": [
+      "Invertebrado",
+      "Corpo mole",
+      "Umidade",
+      "Mar"
+    ]
+  },
+  {
+    "theme": "Aves domésticas",
+    "words": [
+      "Galinha",
+      "Pato",
+      "Ganso",
+      "Peru",
+      "Codorna",
+      "Galinha-d'angola"
+    ],
+    "hints": [
+      "Ovos",
+      "Bico",
+      "Penas",
+      "Sítio"
+    ]
+  },
+  {
+    "theme": "Aves de estimação",
+    "words": [
+      "Papagaio",
+      "Periquito",
+      "Calopsita",
+      "Canário",
+      "Agapórnis",
+      "Cacatua"
+    ],
+    "hints": [
+      "Gaiola",
+      "Poleiro",
+      "Bico",
+      "Canto"
+    ]
+  },
+  {
+    "theme": "Peixes comuns",
+    "words": [
+      "Tilápia",
+      "Sardinha",
+      "Atum",
+      "Salmão",
+      "Truta",
+      "Bacalhau"
+    ],
+    "hints": [
+      "Água",
+      "Escamas",
+      "Pesca",
+      "Filé"
+    ]
+  },
+  {
+    "theme": "Animais noturnos",
+    "words": [
+      "Morcego",
+      "Coruja",
+      "Gambá",
+      "Ouriço",
+      "Lêmure",
+      "Guaxinim"
+    ],
+    "hints": [
+      "Escuridão",
+      "Abrigo",
+      "Noite",
+      "Silêncio"
+    ]
+  },
+  {
+    "theme": "Flores de jardim",
+    "words": [
+      "Rosa",
+      "Tulipa",
+      "Girassol",
+      "Margarida",
+      "Cravo",
+      "Orquídea"
+    ],
+    "hints": [
+      "Pétala",
+      "Buquê",
+      "Jardim",
+      "Vaso"
+    ]
+  },
+  {
+    "theme": "Árvores frutíferas",
+    "words": [
+      "Macieira",
+      "Mangueira",
+      "Goiabeira",
+      "Laranjeira",
+      "Jabuticabeira",
+      "Pereira"
+    ],
+    "hints": [
+      "Pomar",
+      "Galho",
+      "Colheita",
+      "Semente"
+    ]
+  },
+  {
+    "theme": "Temperos verdes",
+    "words": [
+      "Salsa",
+      "Cebolinha",
+      "Coentro",
+      "Manjericão",
+      "Hortelã",
+      "Alecrim"
+    ],
+    "hints": [
+      "Folha",
+      "Aroma",
+      "Receita",
+      "Horta"
+    ]
+  },
+  {
+    "theme": "Cogumelos comestíveis",
+    "words": [
+      "Champignon",
+      "Shiitake",
+      "Shimeji",
+      "Portobello",
+      "Porcini",
+      "Enoki"
+    ],
+    "hints": [
+      "Fungo",
+      "Cozinha",
+      "Umidade",
+      "Textura"
+    ]
+  },
+  {
+    "theme": "Paisagens naturais",
+    "words": [
+      "Montanha",
+      "Vale",
+      "Colina",
+      "Planalto",
+      "Cânion",
+      "Serra"
+    ],
+    "hints": [
+      "Relevo",
+      "Altitude",
+      "Horizonte",
+      "Trilha"
+    ]
+  },
+  {
+    "theme": "Águas interiores",
+    "words": [
+      "Rio",
+      "Lago",
+      "Lagoa",
+      "Riacho",
+      "Cachoeira",
+      "Represa"
+    ],
+    "hints": [
+      "Margem",
+      "Água doce",
+      "Correnteza",
+      "Natureza"
+    ]
+  },
+  {
+    "theme": "Ambientes costeiros",
+    "words": [
+      "Baía",
+      "Golfo",
+      "Enseada",
+      "Estuário",
+      "Manguezal",
+      "Laguna"
+    ],
+    "hints": [
+      "Maré",
+      "Costa",
+      "Água salgada",
+      "Litoral"
+    ]
+  },
+  {
+    "theme": "Formações rochosas",
+    "words": [
+      "Penhasco",
+      "Gruta",
+      "Caverna",
+      "Arco natural",
+      "Falésia",
+      "Pedra gigante"
+    ],
+    "hints": [
+      "Erosão",
+      "Rocha",
+      "Paisagem",
+      "Geologia"
+    ]
+  },
+  {
+    "theme": "Pedras preciosas",
+    "words": [
+      "Diamante",
+      "Rubi",
+      "Safira",
+      "Esmeralda",
+      "Ametista",
+      "Topázio"
+    ],
+    "hints": [
+      "Joia",
+      "Lapidação",
+      "Brilho",
+      "Valor"
+    ]
+  },
+  {
+    "theme": "Desastres naturais",
+    "words": [
+      "Terremoto",
+      "Tsunami",
+      "Furacão",
+      "Tornado",
+      "Deslizamento",
+      "Enchente"
+    ],
+    "hints": [
+      "Alerta",
+      "Evacuação",
+      "Destruição",
+      "Natureza"
+    ]
+  },
+  {
+    "theme": "Nuvens e tempestades",
+    "words": [
+      "Nuvem",
+      "Raio",
+      "Trovão",
+      "Relâmpago",
+      "Vendaval",
+      "Temporal"
+    ],
+    "hints": [
+      "Céu",
+      "Chuva",
+      "Previsão",
+      "Atmosfera"
+    ]
+  },
+  {
+    "theme": "Estações e períodos climáticos",
+    "words": [
+      "Verão",
+      "Inverno",
+      "Primavera",
+      "Outono",
+      "Estação seca",
+      "Estação chuvosa"
+    ],
+    "hints": [
+      "Calendário",
+      "Temperatura",
+      "Clima",
+      "Mudança"
+    ]
+  },
+  {
+    "theme": "Planetas do Sistema Solar",
+    "words": [
+      "Mercúrio",
+      "Vênus",
+      "Marte",
+      "Júpiter",
+      "Saturno",
+      "Netuno"
+    ],
+    "hints": [
+      "Gravidade",
+      "Órbita",
+      "Espaço",
+      "Telescópio"
+    ]
+  },
+  {
+    "theme": "Exploração espacial",
+    "words": [
+      "Foguete",
+      "Satélite",
+      "Sonda",
+      "Estação espacial",
+      "Cápsula",
+      "Ônibus espacial"
+    ],
+    "hints": [
+      "Lançamento",
+      "Missão",
+      "Astronauta",
+      "Tecnologia"
+    ]
+  },
+  {
+    "theme": "Instrumentos de sopro",
+    "words": [
+      "Flauta",
+      "Clarinete",
+      "Saxofone",
+      "Trompete",
+      "Trombone",
+      "Tuba"
+    ],
+    "hints": [
+      "Sopro",
+      "Orquestra",
+      "Notas",
+      "Respiração"
+    ]
+  },
+  {
+    "theme": "Instrumentos de percussão",
+    "words": [
+      "Pandeiro",
+      "Tambor",
+      "Surdo",
+      "Bumbo",
+      "Caixa",
+      "Conga"
+    ],
+    "hints": [
+      "Ritmo",
+      "Batida",
+      "Ensaio",
+      "Mãos"
+    ]
+  },
+  {
+    "theme": "Gêneros musicais",
+    "words": [
+      "Rock",
+      "Pop",
+      "Jazz",
+      "Blues",
+      "Soul",
+      "Reggae"
+    ],
+    "hints": [
+      "Disco",
+      "Banda",
+      "Festival",
+      "Playlist"
+    ]
+  },
+  {
+    "theme": "Música brasileira",
+    "words": [
+      "Samba",
+      "Pagode",
+      "Forró",
+      "Bossa nova",
+      "Sertanejo",
+      "MPB"
+    ],
+    "hints": [
+      "Brasil",
+      "Show",
+      "Dança",
+      "Rádio"
+    ]
+  },
+  {
+    "theme": "Dança",
+    "words": [
+      "Balé",
+      "Tango",
+      "Salsa",
+      "Valsa",
+      "Samba de gafieira",
+      "Bolero"
+    ],
+    "hints": [
+      "Passos",
+      "Coreografia",
+      "Salão",
+      "Música"
+    ]
+  },
+  {
+    "theme": "Equipamentos de áudio",
+    "words": [
+      "Microfone",
+      "Alto-falante",
+      "Fone de ouvido",
+      "Amplificador",
+      "Mesa de som",
+      "Monitor de áudio"
+    ],
+    "hints": [
+      "Volume",
+      "Cabo",
+      "Som",
+      "Estúdio"
+    ]
+  },
+  {
+    "theme": "Acessórios musicais",
+    "words": [
+      "Metrônomo",
+      "Afinador",
+      "Palheta",
+      "Capotraste",
+      "Estante de partitura",
+      "Correia"
+    ],
+    "hints": [
+      "Ensaio",
+      "Instrumento",
+      "Músico",
+      "Apresentação"
+    ]
+  },
+  {
+    "theme": "Gêneros de filme",
+    "words": [
+      "Comédia",
+      "Drama",
+      "Terror",
+      "Suspense",
+      "Romance",
+      "Ficção científica"
+    ],
+    "hints": [
+      "Cinema",
+      "Roteiro",
+      "Sessão",
+      "Tela"
+    ]
+  },
+  {
+    "theme": "Produção audiovisual",
+    "words": [
+      "Câmera",
+      "Tripé",
+      "Refletor",
+      "Claquete",
+      "Microfone de lapela",
+      "Teleprompter"
+    ],
+    "hints": [
+      "Filmagem",
+      "Cena",
+      "Estúdio",
+      "Equipamento"
+    ]
+  },
+  {
+    "theme": "Tipos de espetáculo",
+    "words": [
+      "Musical",
+      "Ópera",
+      "Peça teatral",
+      "Circo",
+      "Stand-up",
+      "Concerto"
+    ],
+    "hints": [
+      "Palco",
+      "Plateia",
+      "Ingresso",
+      "Aplauso"
+    ]
+  },
+  {
+    "theme": "Artes visuais",
+    "words": [
+      "Pintura",
+      "Desenho",
+      "Gravura",
+      "Colagem",
+      "Escultura",
+      "Fotografia"
+    ],
+    "hints": [
+      "Exposição",
+      "Artista",
+      "Composição",
+      "Galeria"
+    ]
+  },
+  {
+    "theme": "Materiais de pintura",
+    "words": [
+      "Aquarela",
+      "Guache",
+      "Tinta a óleo",
+      "Tinta acrílica",
+      "Pastel",
+      "Nanquim"
+    ],
+    "hints": [
+      "Cor",
+      "Papel",
+      "Arte",
+      "Pincel"
+    ]
+  },
+  {
+    "theme": "Leituras",
+    "words": [
+      "Romance",
+      "Conto",
+      "Crônica",
+      "Poesia",
+      "Biografia",
+      "Ensaio"
+    ],
+    "hints": [
+      "Livro",
+      "Autor",
+      "Leitura",
+      "Editora"
+    ]
+  },
+  {
+    "theme": "Publicações",
+    "words": [
+      "Jornal",
+      "Revista",
+      "Boletim",
+      "Almanaque",
+      "Catálogo",
+      "Folheto"
+    ],
+    "hints": [
+      "Impressão",
+      "Edição",
+      "Capa",
+      "Páginas"
+    ]
+  },
+  {
+    "theme": "Jogos de cartas",
+    "words": [
+      "Truco",
+      "Buraco",
+      "Pôquer",
+      "Blackjack",
+      "Paciência",
+      "Uno"
+    ],
+    "hints": [
+      "Baralho",
+      "Mão",
+      "Mesa",
+      "Rodada"
+    ]
+  },
+  {
+    "theme": "Jogos de palavras",
+    "words": [
+      "Forca",
+      "Palavras cruzadas",
+      "Stop",
+      "Caça-palavras",
+      "Anagrama",
+      "Scrabble"
+    ],
+    "hints": [
+      "Letras",
+      "Vocabulário",
+      "Papel",
+      "Raciocínio"
+    ]
+  },
+  {
+    "theme": "Jogos de infância",
+    "words": [
+      "Pega-pega",
+      "Esconde-esconde",
+      "Queimada",
+      "Amarelinha",
+      "Pular corda",
+      "Cabo de guerra"
+    ],
+    "hints": [
+      "Recreio",
+      "Brincadeira",
+      "Amigos",
+      "Rua"
+    ]
+  },
+  {
+    "theme": "Jogos eletrônicos clássicos",
+    "words": [
+      "Tetris",
+      "Pac-Man",
+      "Space Invaders",
+      "Pong",
+      "Donkey Kong",
+      "Frogger"
+    ],
+    "hints": [
+      "Arcade",
+      "Pontuação",
+      "Fase",
+      "Controle"
+    ]
+  },
+  {
+    "theme": "Gêneros de videogame",
+    "words": [
+      "Plataforma",
+      "Corrida",
+      "Luta",
+      "Estratégia",
+      "RPG",
+      "Aventura"
+    ],
+    "hints": [
+      "Console",
+      "Fase",
+      "Jogador",
+      "Controle"
+    ]
+  },
+  {
+    "theme": "Controles de videogame",
+    "words": [
+      "Joystick",
+      "Gamepad",
+      "Volante",
+      "Controle arcade",
+      "Teclado gamer",
+      "Controle de movimento"
+    ],
+    "hints": [
+      "Comando",
+      "Botões",
+      "Partida",
+      "Jogador"
+    ]
+  },
+  {
+    "theme": "Esportes de raquete",
+    "words": [
+      "Tênis",
+      "Badminton",
+      "Squash",
+      "Padel",
+      "Beach tennis",
+      "Tênis de mesa"
+    ],
+    "hints": [
+      "Raquete",
+      "Partida",
+      "Saque",
+      "Ponto"
+    ]
+  },
+  {
+    "theme": "Esportes de combate",
+    "words": [
+      "Boxe",
+      "Judô",
+      "Karatê",
+      "Taekwondo",
+      "Jiu-jítsu",
+      "Muay thai"
+    ],
+    "hints": [
+      "Luta",
+      "Treino",
+      "Competição",
+      "Oponente"
+    ]
+  },
+  {
+    "theme": "Modalidades aquáticas",
+    "words": [
+      "Natação",
+      "Surfe",
+      "Polo aquático",
+      "Canoagem",
+      "Remo",
+      "Nado artístico"
+    ],
+    "hints": [
+      "Água",
+      "Treino",
+      "Competição",
+      "Movimento"
+    ]
+  },
+  {
+    "theme": "Esportes de aventura",
+    "words": [
+      "Escalada",
+      "Rapel",
+      "Trekking",
+      "Mountain bike",
+      "Rafting",
+      "Parapente"
+    ],
+    "hints": [
+      "Natureza",
+      "Equipamento",
+      "Adrenalina",
+      "Segurança"
+    ]
+  },
+  {
+    "theme": "Atletismo",
+    "words": [
+      "Maratona",
+      "Revezamento",
+      "Salto em distância",
+      "Salto em altura",
+      "Arremesso de peso",
+      "Corrida com barreiras"
+    ],
+    "hints": [
+      "Estádio",
+      "Medalha",
+      "Treino",
+      "Recorde"
+    ]
+  },
+  {
+    "theme": "Exercícios de academia",
+    "words": [
+      "Agachamento",
+      "Supino",
+      "Remada",
+      "Leg press",
+      "Desenvolvimento",
+      "Levantamento terra"
+    ],
+    "hints": [
+      "Peso",
+      "Repetição",
+      "Série",
+      "Músculo"
+    ]
+  },
+  {
+    "theme": "Acessórios esportivos",
+    "words": [
+      "Halter",
+      "Anilha",
+      "Elástico",
+      "Corda de pular",
+      "Colchonete",
+      "Kettlebell"
+    ],
+    "hints": [
+      "Treino",
+      "Academia",
+      "Exercício",
+      "Resistência"
+    ]
+  },
+  {
+    "theme": "Modalidades de ciclismo",
+    "words": [
+      "Ciclismo de estrada",
+      "BMX",
+      "Mountain bike",
+      "Ciclismo de pista",
+      "Ciclocross",
+      "Gravel"
+    ],
+    "hints": [
+      "Pedal",
+      "Capacete",
+      "Rodas",
+      "Percurso"
+    ]
+  },
+  {
+    "theme": "Posições no futebol",
+    "words": [
+      "Goleiro",
+      "Zagueiro",
+      "Lateral",
+      "Volante",
+      "Meia",
+      "Atacante"
+    ],
+    "hints": [
+      "Campo",
+      "Formação",
+      "Time",
+      "Técnico"
+    ]
+  },
+  {
+    "theme": "Objetos do futebol",
+    "words": [
+      "Bola",
+      "Chuteira",
+      "Caneleira",
+      "Luva",
+      "Apito",
+      "Rede"
+    ],
+    "hints": [
+      "Estádio",
+      "Partida",
+      "Campo",
+      "Equipamento"
+    ]
+  },
+  {
+    "theme": "Sanduíches",
+    "words": [
+      "Hambúrguer",
+      "Cachorro-quente",
+      "Misto-quente",
+      "X-salada",
+      "Bauru",
+      "Croque monsieur"
+    ],
+    "hints": [
+      "Pão",
+      "Recheio",
+      "Lanchonete",
+      "Molho"
+    ]
+  },
+  {
+    "theme": "Comidas de padaria",
+    "words": [
+      "Pão francês",
+      "Croissant",
+      "Pão de queijo",
+      "Brioche",
+      "Bisnaguinha",
+      "Pão doce"
+    ],
+    "hints": [
+      "Forno",
+      "Café da manhã",
+      "Massa",
+      "Fermento"
+    ]
+  },
+  {
+    "theme": "Salgados de festa",
+    "words": [
+      "Coxinha",
+      "Risole",
+      "Quibe",
+      "Empada",
+      "Esfiha",
+      "Enroladinho"
+    ],
+    "hints": [
+      "Recheio",
+      "Festa",
+      "Bandeja",
+      "Lanche"
+    ]
+  },
+  {
+    "theme": "Pratos brasileiros",
+    "words": [
+      "Feijoada",
+      "Moqueca",
+      "Baião de dois",
+      "Galinhada",
+      "Arroz carreteiro",
+      "Bobó de camarão"
+    ],
+    "hints": [
+      "Almoço",
+      "Receita",
+      "Tempero",
+      "Tradição"
+    ]
+  },
+  {
+    "theme": "Pratos japoneses",
+    "words": [
+      "Sushi",
+      "Sashimi",
+      "Temaki",
+      "Yakisoba",
+      "Lámen",
+      "Tempurá"
+    ],
+    "hints": [
+      "Japão",
+      "Restaurante",
+      "Hashi",
+      "Molho"
+    ]
+  },
+  {
+    "theme": "Pratos mexicanos",
+    "words": [
+      "Taco",
+      "Burrito",
+      "Quesadilla",
+      "Nachos",
+      "Enchilada",
+      "Tostada"
+    ],
+    "hints": [
+      "Tortilha",
+      "Pimenta",
+      "Recheio",
+      "México"
+    ]
+  },
+  {
+    "theme": "Sobremesas geladas",
+    "words": [
+      "Sorvete",
+      "Picolé",
+      "Sundae",
+      "Gelato",
+      "Sorbet",
+      "Açaí"
+    ],
+    "hints": [
+      "Frio",
+      "Doce",
+      "Verão",
+      "Freezer"
+    ]
+  },
+  {
+    "theme": "Bolos clássicos",
+    "words": [
+      "Bolo de cenoura",
+      "Bolo de chocolate",
+      "Bolo de fubá",
+      "Bolo de laranja",
+      "Bolo de coco",
+      "Bolo de banana"
+    ],
+    "hints": [
+      "Forno",
+      "Fatia",
+      "Farinha",
+      "Café"
+    ]
+  },
+  {
+    "theme": "Doces de confeitaria",
+    "words": [
+      "Pudim",
+      "Mousse",
+      "Pavê",
+      "Cheesecake",
+      "Brownie",
+      "Torta doce"
+    ],
+    "hints": [
+      "Sobremesa",
+      "Açúcar",
+      "Receita",
+      "Porção"
+    ]
+  },
+  {
+    "theme": "Tipos de queijo",
+    "words": [
+      "Muçarela",
+      "Parmesão",
+      "Provolone",
+      "Gorgonzola",
+      "Brie",
+      "Ricota"
+    ],
+    "hints": [
+      "Leite",
+      "Laticínio",
+      "Fatia",
+      "Sabor"
+    ]
+  },
+  {
+    "theme": "Embutidos e frios",
+    "words": [
+      "Presunto",
+      "Salame",
+      "Mortadela",
+      "Peito de peru",
+      "Copa",
+      "Pastrami"
+    ],
+    "hints": [
+      "Fatia",
+      "Sanduíche",
+      "Frios",
+      "Tábua"
+    ]
+  },
+  {
+    "theme": "Carnes de churrasco",
+    "words": [
+      "Picanha",
+      "Fraldinha",
+      "Maminha",
+      "Contrafilé",
+      "Costela",
+      "Alcatra"
+    ],
+    "hints": [
+      "Brasa",
+      "Espeto",
+      "Churrasqueira",
+      "Sal"
+    ]
+  },
+  {
+    "theme": "Métodos de preparo",
+    "words": [
+      "Assar",
+      "Grelhar",
+      "Fritar",
+      "Cozinhar",
+      "Refogar",
+      "Gratinar"
+    ],
+    "hints": [
+      "Calor",
+      "Receita",
+      "Cozinha",
+      "Preparo"
+    ]
+  },
+  {
+    "theme": "Molhos",
+    "words": [
+      "Ketchup",
+      "Mostarda",
+      "Maionese",
+      "Barbecue",
+      "Pesto",
+      "Tártaro"
+    ],
+    "hints": [
+      "Condimento",
+      "Sabor",
+      "Refeição",
+      "Pote"
+    ]
+  },
+  {
+    "theme": "Frutas tropicais",
+    "words": [
+      "Manga",
+      "Abacaxi",
+      "Mamão",
+      "Maracujá",
+      "Goiaba",
+      "Pitaya"
+    ],
+    "hints": [
+      "Polpa",
+      "Suco",
+      "Semente",
+      "Calor"
+    ]
+  },
+  {
+    "theme": "Frutas de lanche",
+    "words": [
+      "Maçã",
+      "Pera",
+      "Banana",
+      "Pêssego",
+      "Ameixa",
+      "Nectarina"
+    ],
+    "hints": [
+      "Fruta",
+      "Casca",
+      "Lanche",
+      "Doçura"
+    ]
+  },
+  {
+    "theme": "Oleaginosas",
+    "words": [
+      "Amêndoa",
+      "Noz",
+      "Avelã",
+      "Pistache",
+      "Castanha de caju",
+      "Castanha-do-pará"
+    ],
+    "hints": [
+      "Casca",
+      "Crocância",
+      "Lanche",
+      "Óleo"
+    ]
+  },
+  {
+    "theme": "Grãos e leguminosas",
+    "words": [
+      "Feijão",
+      "Lentilha",
+      "Grão-de-bico",
+      "Ervilha",
+      "Soja",
+      "Fava"
+    ],
+    "hints": [
+      "Panela",
+      "Proteína",
+      "Grão",
+      "Cozimento"
+    ]
+  },
+  {
+    "theme": "Cereais",
+    "words": [
+      "Arroz",
+      "Trigo",
+      "Aveia",
+      "Cevada",
+      "Milho",
+      "Centeio"
+    ],
+    "hints": [
+      "Colheita",
+      "Farinha",
+      "Grão",
+      "Plantação"
+    ]
+  },
+  {
+    "theme": "Bebidas não alcoólicas",
+    "words": [
+      "Refrigerante",
+      "Suco",
+      "Água de coco",
+      "Chá gelado",
+      "Limonada",
+      "Vitamina"
+    ],
+    "hints": [
+      "Copo",
+      "Gelo",
+      "Sede",
+      "Bebida"
+    ]
+  },
+  {
+    "theme": "Tipos de café",
+    "words": [
+      "Expresso",
+      "Americano",
+      "Macchiato",
+      "Latte",
+      "Cappuccino",
+      "Mocha"
+    ],
+    "hints": [
+      "Cafeteria",
+      "Xícara",
+      "Cafeína",
+      "Barista"
+    ]
+  },
+  {
+    "theme": "Chás e infusões",
+    "words": [
+      "Chá preto",
+      "Chá verde",
+      "Chá branco",
+      "Camomila",
+      "Erva-doce",
+      "Hibisco"
+    ],
+    "hints": [
+      "Infusão",
+      "Água quente",
+      "Aroma",
+      "Xícara"
+    ]
+  },
+  {
+    "theme": "Doces com chocolate",
+    "words": [
+      "Trufa",
+      "Bombom",
+      "Barra de chocolate",
+      "Brigadeiro",
+      "Ganache",
+      "Fondue"
+    ],
+    "hints": [
+      "Cacau",
+      "Doçura",
+      "Derreter",
+      "Presente"
+    ]
+  },
+  {
+    "theme": "Potes e recipientes",
+    "words": [
+      "Pote",
+      "Tigela",
+      "Jarra",
+      "Garrafa",
+      "Caneca",
+      "Copo"
+    ],
+    "hints": [
+      "Recipiente",
+      "Volume",
+      "Cozinha",
+      "Conteúdo"
+    ]
+  },
+  {
+    "theme": "Panelas",
+    "words": [
+      "Frigideira",
+      "Caçarola",
+      "Panela de pressão",
+      "Wok",
+      "Caldeirão",
+      "Leiteira"
+    ],
+    "hints": [
+      "Fogão",
+      "Calor",
+      "Cozimento",
+      "Cabo"
+    ]
+  },
+  {
+    "theme": "Eletrodomésticos de cozinha",
+    "words": [
+      "Liquidificador",
+      "Batedeira",
+      "Air fryer",
+      "Micro-ondas",
+      "Forno elétrico",
+      "Processador"
+    ],
+    "hints": [
+      "Tomada",
+      "Preparo",
+      "Bancada",
+      "Energia"
+    ]
+  },
+  {
+    "theme": "Eletrodomésticos de casa",
+    "words": [
+      "Geladeira",
+      "Freezer",
+      "Lavadora",
+      "Secadora",
+      "Aspirador",
+      "Ar-condicionado"
+    ],
+    "hints": [
+      "Energia",
+      "Casa",
+      "Motor",
+      "Manutenção"
+    ]
+  },
+  {
+    "theme": "Objetos de banheiro",
+    "words": [
+      "Saboneteira",
+      "Toalha",
+      "Escova de dentes",
+      "Pente",
+      "Esponja",
+      "Espelho"
+    ],
+    "hints": [
+      "Pia",
+      "Higiene",
+      "Banheiro",
+      "Limpeza"
+    ]
+  },
+  {
+    "theme": "Produtos de higiene",
+    "words": [
+      "Sabonete",
+      "Xampu",
+      "Condicionador",
+      "Desodorante",
+      "Creme dental",
+      "Enxaguante"
+    ],
+    "hints": [
+      "Banheiro",
+      "Fragrância",
+      "Embalagem",
+      "Rotina"
+    ]
+  },
+  {
+    "theme": "Itens de maquiagem",
+    "words": [
+      "Batom",
+      "Blush",
+      "Rímel",
+      "Base",
+      "Corretivo",
+      "Sombra"
+    ],
+    "hints": [
+      "Espelho",
+      "Pincel",
+      "Rosto",
+      "Necessaire"
+    ]
+  },
+  {
+    "theme": "Acessórios de cabelo",
+    "words": [
+      "Presilha",
+      "Tiara",
+      "Elástico",
+      "Grampo",
+      "Faixa",
+      "Piranha"
+    ],
+    "hints": [
+      "Penteado",
+      "Cabelo",
+      "Enfeite",
+      "Prender"
+    ]
+  },
+  {
+    "theme": "Joias e adornos",
+    "words": [
+      "Anel",
+      "Colar",
+      "Pulseira",
+      "Brinco",
+      "Broche",
+      "Pingente"
+    ],
+    "hints": [
+      "Metal",
+      "Acessório",
+      "Presente",
+      "Brilho"
+    ]
+  },
+  {
+    "theme": "Tipos de bolsa",
+    "words": [
+      "Mochila",
+      "Bolsa de ombro",
+      "Pochete",
+      "Carteira",
+      "Bolsa transversal",
+      "Clutch"
+    ],
+    "hints": [
+      "Alça",
+      "Pertences",
+      "Transporte",
+      "Acessório"
+    ]
+  },
+  {
+    "theme": "Tipos de chapéu",
+    "words": [
+      "Boné",
+      "Boina",
+      "Fedora",
+      "Cartola",
+      "Viseira",
+      "Chapéu de palha"
+    ],
+    "hints": [
+      "Cabeça",
+      "Acessório",
+      "Estilo",
+      "Proteção"
+    ]
+  },
+  {
+    "theme": "Roupas de baixo",
+    "words": [
+      "Calça",
+      "Bermuda",
+      "Shorts",
+      "Saia",
+      "Legging",
+      "Calça jeans"
+    ],
+    "hints": [
+      "Cintura",
+      "Tecido",
+      "Roupa",
+      "Guarda-roupa"
+    ]
+  },
+  {
+    "theme": "Tecidos",
+    "words": [
+      "Algodão",
+      "Linho",
+      "Seda",
+      "Lã",
+      "Veludo",
+      "Poliéster"
+    ],
+    "hints": [
+      "Fio",
+      "Costura",
+      "Textura",
+      "Vestuário"
+    ]
+  },
+  {
+    "theme": "Costura",
+    "words": [
+      "Agulha",
+      "Linha",
+      "Dedal",
+      "Alfinete",
+      "Tesoura",
+      "Fita métrica"
+    ],
+    "hints": [
+      "Tecido",
+      "Ajuste",
+      "Roupa",
+      "Artesanato"
+    ]
+  },
+  {
+    "theme": "Roupa de cama",
+    "words": [
+      "Lençol",
+      "Fronha",
+      "Colcha",
+      "Edredom",
+      "Cobertor",
+      "Capa de duvet"
+    ],
+    "hints": [
+      "Quarto",
+      "Cama",
+      "Lavagem",
+      "Sono"
+    ]
+  },
+  {
+    "theme": "Iluminação",
+    "words": [
+      "Lâmpada",
+      "Lustre",
+      "Abajur",
+      "Lanterna",
+      "Vela",
+      "Luminária"
+    ],
+    "hints": [
+      "Luz",
+      "Escuridão",
+      "Ambiente",
+      "Claridade"
+    ]
+  },
+  {
+    "theme": "Limpeza doméstica",
+    "words": [
+      "Vassoura",
+      "Rodo",
+      "Esfregão",
+      "Pá de lixo",
+      "Escova",
+      "Pano"
+    ],
+    "hints": [
+      "Poeira",
+      "Chão",
+      "Limpeza",
+      "Balde"
+    ]
+  },
+  {
+    "theme": "Produtos de limpeza",
+    "words": [
+      "Detergente",
+      "Desinfetante",
+      "Sabão em pó",
+      "Amaciante",
+      "Água sanitária",
+      "Limpador multiuso"
+    ],
+    "hints": [
+      "Limpeza",
+      "Embalagem",
+      "Dosagem",
+      "Casa"
+    ]
+  },
+  {
+    "theme": "Organização doméstica",
+    "words": [
+      "Gaveta",
+      "Caixa organizadora",
+      "Cesto",
+      "Prateleira",
+      "Cabide",
+      "Armário"
+    ],
+    "hints": [
+      "Guardar",
+      "Espaço",
+      "Arrumação",
+      "Pertences"
+    ]
+  },
+  {
+    "theme": "Decoração de sala",
+    "words": [
+      "Quadro",
+      "Tapete",
+      "Cortina",
+      "Almofada",
+      "Vaso",
+      "Escultura"
+    ],
+    "hints": [
+      "Ambiente",
+      "Estilo",
+      "Casa",
+      "Sala"
+    ]
+  },
+  {
+    "theme": "Cômodos residenciais",
+    "words": [
+      "Quarto",
+      "Sala",
+      "Cozinha",
+      "Banheiro",
+      "Escritório",
+      "Lavanderia"
+    ],
+    "hints": [
+      "Casa",
+      "Porta",
+      "Planta",
+      "Ambiente"
+    ]
+  },
+  {
+    "theme": "Partes de uma casa",
+    "words": [
+      "Telhado",
+      "Parede",
+      "Piso",
+      "Teto",
+      "Janela",
+      "Porta"
+    ],
+    "hints": [
+      "Construção",
+      "Reforma",
+      "Material",
+      "Estrutura"
+    ]
+  },
+  {
+    "theme": "Materiais de construção",
+    "words": [
+      "Tijolo",
+      "Bloco",
+      "Cimento",
+      "Argamassa",
+      "Concreto",
+      "Gesso"
+    ],
+    "hints": [
+      "Obra",
+      "Parede",
+      "Reforma",
+      "Pedreiro"
+    ]
+  },
+  {
+    "theme": "Ferramentas elétricas",
+    "words": [
+      "Furadeira",
+      "Parafusadeira",
+      "Lixadeira",
+      "Serra circular",
+      "Esmerilhadeira",
+      "Martelete"
+    ],
+    "hints": [
+      "Motor",
+      "Oficina",
+      "Obra",
+      "Equipamento"
+    ]
+  },
+  {
+    "theme": "Fixadores",
+    "words": [
+      "Parafuso",
+      "Prego",
+      "Porca",
+      "Arruela",
+      "Rebite",
+      "Bucha"
+    ],
+    "hints": [
+      "Fixação",
+      "Montagem",
+      "Ferramenta",
+      "Peça"
+    ]
+  },
+  {
+    "theme": "Papelaria",
+    "words": [
+      "Grampeador",
+      "Furador",
+      "Régua",
+      "Cola",
+      "Fita adesiva",
+      "Tesoura"
+    ],
+    "hints": [
+      "Escritório",
+      "Papel",
+      "Gaveta",
+      "Material"
+    ]
+  },
+  {
+    "theme": "Tipos de papel",
+    "words": [
+      "Cartolina",
+      "Papel kraft",
+      "Papel sulfite",
+      "Papel vegetal",
+      "Papel crepom",
+      "Papel fotográfico"
+    ],
+    "hints": [
+      "Folha",
+      "Corte",
+      "Gramatura",
+      "Papelaria"
+    ]
+  },
+  {
+    "theme": "Mochila escolar",
+    "words": [
+      "Caderno",
+      "Livro didático",
+      "Estojo",
+      "Régua",
+      "Agenda",
+      "Fichário"
+    ],
+    "hints": [
+      "Aula",
+      "Escola",
+      "Estudo",
+      "Material"
+    ]
+  },
+  {
+    "theme": "Disciplinas escolares",
+    "words": [
+      "Matemática",
+      "História",
+      "Geografia",
+      "Biologia",
+      "Física",
+      "Química"
+    ],
+    "hints": [
+      "Professor",
+      "Prova",
+      "Aula",
+      "Caderno"
+    ]
+  },
+  {
+    "theme": "Profissões da saúde",
+    "words": [
+      "Médico",
+      "Enfermeiro",
+      "Dentista",
+      "Fisioterapeuta",
+      "Farmacêutico",
+      "Nutricionista"
+    ],
+    "hints": [
+      "Paciente",
+      "Consulta",
+      "Saúde",
+      "Atendimento"
+    ]
+  },
+  {
+    "theme": "Profissões da construção",
+    "words": [
+      "Arquiteto",
+      "Engenheiro civil",
+      "Pedreiro",
+      "Eletricista",
+      "Encanador",
+      "Pintor"
+    ],
+    "hints": [
+      "Obra",
+      "Reforma",
+      "Projeto",
+      "Ferramenta"
+    ]
+  },
+  {
+    "theme": "Profissões da alimentação",
+    "words": [
+      "Cozinheiro",
+      "Padeiro",
+      "Confeiteiro",
+      "Açougueiro",
+      "Garçom",
+      "Barista"
+    ],
+    "hints": [
+      "Alimento",
+      "Cliente",
+      "Serviço",
+      "Cozinha"
+    ]
+  },
+  {
+    "theme": "Profissões de escritório",
+    "words": [
+      "Contador",
+      "Analista financeiro",
+      "Administrador",
+      "Advogado",
+      "Secretário",
+      "Auditor"
+    ],
+    "hints": [
+      "Reunião",
+      "Documento",
+      "Trabalho",
+      "Escritório"
+    ]
+  },
+  {
+    "theme": "Profissões da tecnologia",
+    "words": [
+      "Programador",
+      "Analista de sistemas",
+      "Designer de interface",
+      "Cientista de dados",
+      "Engenheiro de software",
+      "Administrador de redes"
+    ],
+    "hints": [
+      "Computador",
+      "Projeto",
+      "Tecnologia",
+      "Código"
+    ]
+  },
+  {
+    "theme": "Acessórios de computador",
+    "words": [
+      "Teclado",
+      "Mouse",
+      "Monitor",
+      "Webcam",
+      "Microfone",
+      "Headset"
+    ],
+    "hints": [
+      "Computador",
+      "Mesa",
+      "USB",
+      "Periférico"
+    ]
+  },
+  {
+    "theme": "Componentes de computador",
+    "words": [
+      "Processador",
+      "Placa de vídeo",
+      "Memória RAM",
+      "SSD",
+      "Placa-mãe",
+      "Fonte de alimentação"
+    ],
+    "hints": [
+      "Gabinete",
+      "Hardware",
+      "Desempenho",
+      "Montagem"
+    ]
+  },
+  {
+    "theme": "Dispositivos portáteis",
+    "words": [
+      "Celular",
+      "Tablet",
+      "Notebook",
+      "E-reader",
+      "Smartwatch",
+      "Console portátil"
+    ],
+    "hints": [
+      "Bateria",
+      "Tela",
+      "Carregador",
+      "Portabilidade"
+    ]
+  },
+  {
+    "theme": "Conexões digitais",
+    "words": [
+      "Wi-Fi",
+      "Bluetooth",
+      "USB",
+      "Ethernet",
+      "NFC",
+      "HDMI"
+    ],
+    "hints": [
+      "Dados",
+      "Dispositivo",
+      "Conexão",
+      "Tecnologia"
+    ]
+  },
+  {
+    "theme": "Aplicativos de comunicação",
+    "words": [
+      "WhatsApp",
+      "Telegram",
+      "Signal",
+      "Discord",
+      "Messenger",
+      "Skype"
+    ],
+    "hints": [
+      "Mensagem",
+      "Contato",
+      "Grupo",
+      "Internet"
+    ]
+  },
+  {
+    "theme": "Redes sociais",
+    "words": [
+      "Instagram",
+      "Facebook",
+      "TikTok",
+      "Snapchat",
+      "Pinterest",
+      "Threads"
+    ],
+    "hints": [
+      "Perfil",
+      "Publicação",
+      "Seguidores",
+      "Conteúdo"
+    ]
+  },
+  {
+    "theme": "Arquivos digitais",
+    "words": [
+      "PDF",
+      "DOCX",
+      "TXT",
+      "EPUB",
+      "HTML",
+      "RTF"
+    ],
+    "hints": [
+      "Documento",
+      "Extensão",
+      "Computador",
+      "Leitura"
+    ]
+  },
+  {
+    "theme": "Imagens digitais",
+    "words": [
+      "JPEG",
+      "PNG",
+      "GIF",
+      "WebP",
+      "TIFF",
+      "BMP"
+    ],
+    "hints": [
+      "Imagem",
+      "Pixel",
+      "Arquivo",
+      "Formato"
+    ]
+  },
+  {
+    "theme": "Acessórios de fotografia",
+    "words": [
+      "Lente",
+      "Flash",
+      "Filtro",
+      "Tripé",
+      "Cartão de memória",
+      "Disparador"
+    ],
+    "hints": [
+      "Foto",
+      "Câmera",
+      "Luz",
+      "Equipamento"
+    ]
+  },
+  {
+    "theme": "Veículos urbanos",
+    "words": [
+      "Carro",
+      "Moto",
+      "Bicicleta",
+      "Ônibus",
+      "Van",
+      "Patinete"
+    ],
+    "hints": [
+      "Rua",
+      "Trajeto",
+      "Rodas",
+      "Trânsito"
+    ]
+  },
+  {
+    "theme": "Tipos de automóvel",
+    "words": [
+      "Sedã",
+      "Hatch",
+      "SUV",
+      "Picape",
+      "Conversível",
+      "Minivan"
+    ],
+    "hints": [
+      "Carroceria",
+      "Motor",
+      "Porta",
+      "Garagem"
+    ]
+  },
+  {
+    "theme": "Partes do carro",
+    "words": [
+      "Volante",
+      "Pedal",
+      "Marcha",
+      "Freio de mão",
+      "Retrovisor",
+      "Painel"
+    ],
+    "hints": [
+      "Motorista",
+      "Interior",
+      "Direção",
+      "Veículo"
+    ]
+  },
+  {
+    "theme": "Manutenção automotiva",
+    "words": [
+      "Pneu",
+      "Bateria",
+      "Filtro de óleo",
+      "Vela de ignição",
+      "Pastilha de freio",
+      "Correia dentada"
+    ],
+    "hints": [
+      "Oficina",
+      "Revisão",
+      "Mecânico",
+      "Carro"
+    ]
+  },
+  {
+    "theme": "Embarcações",
+    "words": [
+      "Canoa",
+      "Caiaque",
+      "Lancha",
+      "Veleiro",
+      "Bote",
+      "Iate"
+    ],
+    "hints": [
+      "Navegação",
+      "Água",
+      "Embarque",
+      "Porto"
+    ]
+  },
+  {
+    "theme": "Aeronaves",
+    "words": [
+      "Avião",
+      "Helicóptero",
+      "Planador",
+      "Dirigível",
+      "Balão",
+      "Ultraleve"
+    ],
+    "hints": [
+      "Céu",
+      "Voo",
+      "Piloto",
+      "Altitude"
+    ]
+  },
+  {
+    "theme": "Locais de transporte",
+    "words": [
+      "Rodoviária",
+      "Aeroporto",
+      "Terminal de ônibus",
+      "Estação de trem",
+      "Porto",
+      "Ponto de táxi"
+    ],
+    "hints": [
+      "Passageiro",
+      "Embarque",
+      "Viagem",
+      "Espera"
+    ]
+  },
+  {
+    "theme": "Hospedagem",
+    "words": [
+      "Hotel",
+      "Pousada",
+      "Hostel",
+      "Resort",
+      "Camping",
+      "Chalé"
+    ],
+    "hints": [
+      "Reserva",
+      "Hospedagem",
+      "Viagem",
+      "Noite"
+    ]
+  },
+  {
+    "theme": "Bagagem de viagem",
+    "words": [
+      "Mala",
+      "Mochila",
+      "Nécessaire",
+      "Sacola",
+      "Mala de bordo",
+      "Frasqueira"
+    ],
+    "hints": [
+      "Bagagem",
+      "Viagem",
+      "Zíper",
+      "Pertences"
+    ]
+  },
+  {
+    "theme": "Acessórios de viagem",
+    "words": [
+      "Passaporte",
+      "Carteira de identidade",
+      "Cartão de embarque",
+      "Visto",
+      "Bilhete",
+      "Reserva impressa"
+    ],
+    "hints": [
+      "Viagem",
+      "Documento",
+      "Conferência",
+      "Identificação"
+    ]
+  },
+  {
+    "theme": "Estabelecimentos comerciais",
+    "words": [
+      "Mercado",
+      "Padaria",
+      "Farmácia",
+      "Açougue",
+      "Hortifruti",
+      "Mercearia"
+    ],
+    "hints": [
+      "Compra",
+      "Balcão",
+      "Cliente",
+      "Caixa"
+    ]
+  },
+  {
+    "theme": "Locais de alimentação",
+    "words": [
+      "Restaurante",
+      "Lanchonete",
+      "Cafeteria",
+      "Bistrô",
+      "Cantina",
+      "Hamburgueria"
+    ],
+    "hints": [
+      "Cardápio",
+      "Pedido",
+      "Mesa",
+      "Atendimento"
+    ]
+  },
+  {
+    "theme": "Locais de lazer",
+    "words": [
+      "Parque",
+      "Cinema",
+      "Teatro",
+      "Museu",
+      "Shopping",
+      "Zoológico"
+    ],
+    "hints": [
+      "Passeio",
+      "Público",
+      "Ingresso",
+      "Fim de semana"
+    ]
+  },
+  {
+    "theme": "Locais de atendimento",
+    "words": [
+      "Hospital",
+      "Clínica",
+      "Posto de saúde",
+      "Pronto-socorro",
+      "Consultório",
+      "Laboratório"
+    ],
+    "hints": [
+      "Paciente",
+      "Saúde",
+      "Atendimento",
+      "Espera"
+    ]
+  },
+  {
+    "theme": "Prédios públicos",
+    "words": [
+      "Prefeitura",
+      "Câmara municipal",
+      "Fórum",
+      "Delegacia",
+      "Cartório",
+      "Correios"
+    ],
+    "hints": [
+      "Serviço",
+      "Atendimento",
+      "Documento",
+      "Cidade"
+    ]
+  },
+  {
+    "theme": "Objetos de festa",
+    "words": [
+      "Balão",
+      "Confete",
+      "Serpentina",
+      "Bandeirinha",
+      "Vela de aniversário",
+      "Guirlanda"
+    ],
+    "hints": [
+      "Decoração",
+      "Celebração",
+      "Cor",
+      "Evento"
+    ]
+  },
+  {
+    "theme": "Atrações de parque",
+    "words": [
+      "Roda-gigante",
+      "Montanha-russa",
+      "Carrossel",
+      "Carrinho bate-bate",
+      "Barco viking",
+      "Trem fantasma"
+    ],
+    "hints": [
+      "Diversão",
+      "Fila",
+      "Ingresso",
+      "Brinquedo"
+    ]
+  },
+  {
+    "theme": "Brinquedos infantis",
+    "words": [
+      "Boneca",
+      "Carrinho",
+      "Bola",
+      "Pião",
+      "Ioiô",
+      "Bichinho de pelúcia"
+    ],
+    "hints": [
+      "Brincadeira",
+      "Presente",
+      "Criança",
+      "Diversão"
+    ]
+  },
+  {
+    "theme": "Brinquedos de montar",
+    "words": [
+      "Lego",
+      "Blocos de madeira",
+      "Quebra-cabeça",
+      "Mecano",
+      "Tangram",
+      "Mosaico"
+    ],
+    "hints": [
+      "Peças",
+      "Montagem",
+      "Criatividade",
+      "Encaixe"
+    ]
+  },
+  {
+    "theme": "Formas geométricas",
+    "words": [
+      "Círculo",
+      "Quadrado",
+      "Triângulo",
+      "Retângulo",
+      "Losango",
+      "Trapézio"
+    ],
+    "hints": [
+      "Geometria",
+      "Desenho",
+      "Contorno",
+      "Figura"
+    ]
+  },
+  {
+    "theme": "Sólidos geométricos",
+    "words": [
+      "Cubo",
+      "Esfera",
+      "Cilindro",
+      "Cone",
+      "Pirâmide",
+      "Prisma"
+    ],
+    "hints": [
+      "Volume",
+      "Três dimensões",
+      "Forma",
+      "Matemática"
+    ]
+  },
+  {
+    "theme": "Cores quentes",
+    "words": [
+      "Vermelho",
+      "Laranja",
+      "Amarelo",
+      "Coral",
+      "Terracota",
+      "Dourado"
+    ],
+    "hints": [
+      "Calor",
+      "Pigmento",
+      "Paleta",
+      "Cor"
+    ]
+  },
+  {
+    "theme": "Cores frias",
+    "words": [
+      "Azul",
+      "Verde",
+      "Ciano",
+      "Turquesa",
+      "Violeta",
+      "Índigo"
+    ],
+    "hints": [
+      "Paleta",
+      "Pigmento",
+      "Cor",
+      "Tonalidade"
+    ]
+  },
+  {
+    "theme": "Unidades de tempo",
+    "words": [
+      "Segundo",
+      "Minuto",
+      "Hora",
+      "Dia",
+      "Semana",
+      "Mês"
+    ],
+    "hints": [
+      "Relógio",
+      "Duração",
+      "Calendário",
+      "Contagem"
+    ]
+  },
+  {
+    "theme": "Partes do dia",
+    "words": [
+      "Madrugada",
+      "Amanhecer",
+      "Manhã",
+      "Meio-dia",
+      "Tarde",
+      "Anoitecer"
+    ],
+    "hints": [
+      "Relógio",
+      "Rotina",
+      "Luz",
+      "Horário"
+    ]
+  },
+  {
+    "theme": "Expressões de rosto",
+    "words": [
+      "Sorriso",
+      "Careta",
+      "Piscadela",
+      "Bocejo",
+      "Choro",
+      "Suspiro"
+    ],
+    "hints": [
+      "Expressão",
+      "Rosto",
+      "Reação",
+      "Emoção"
+    ]
+  },
+  {
+    "theme": "Sentimentos",
+    "words": [
+      "Alegria",
+      "Tristeza",
+      "Medo",
+      "Raiva",
+      "Surpresa",
+      "Ansiedade"
+    ],
+    "hints": [
+      "Emoção",
+      "Reação",
+      "Humor",
+      "Sentimento"
+    ]
+  },
+  {
+    "theme": "Partes do rosto",
+    "words": [
+      "Nariz",
+      "Boca",
+      "Olho",
+      "Orelha",
+      "Bochecha",
+      "Queixo"
+    ],
+    "hints": [
+      "Rosto",
+      "Espelho",
+      "Expressão",
+      "Cabeça"
+    ]
+  },
+  {
+    "theme": "Partes da mão",
+    "words": [
+      "Polegar",
+      "Indicador",
+      "Dedo médio",
+      "Anelar",
+      "Mindinho",
+      "Palma"
+    ],
+    "hints": [
+      "Mão",
+      "Toque",
+      "Movimento",
+      "Gesto"
+    ]
+  },
+  {
+    "theme": "Órgãos internos",
+    "words": [
+      "Coração",
+      "Pulmão",
+      "Fígado",
+      "Rim",
+      "Estômago",
+      "Intestino"
+    ],
+    "hints": [
+      "Corpo",
+      "Anatomia",
+      "Saúde",
+      "Função"
+    ]
+  },
+  {
+    "theme": "Ossos do corpo",
+    "words": [
+      "Fêmur",
+      "Tíbia",
+      "Úmero",
+      "Rádio",
+      "Ulna",
+      "Clavícula"
+    ],
+    "hints": [
+      "Esqueleto",
+      "Fratura",
+      "Anatomia",
+      "Osso"
+    ]
+  },
+  {
+    "theme": "Especialidades médicas",
+    "words": [
+      "Cardiologia",
+      "Dermatologia",
+      "Neurologia",
+      "Ortopedia",
+      "Pediatria",
+      "Oftalmologia"
+    ],
+    "hints": [
+      "Consulta",
+      "Especialista",
+      "Hospital",
+      "Paciente"
+    ]
+  },
+  {
+    "theme": "Objetos de consultório",
+    "words": [
+      "Estetoscópio",
+      "Termômetro",
+      "Oxímetro",
+      "Otoscópio",
+      "Esfigmomanômetro",
+      "Lanterna clínica"
+    ],
+    "hints": [
+      "Exame",
+      "Medição",
+      "Consulta",
+      "Saúde"
+    ]
+  },
+  {
+    "theme": "Primeiros socorros",
+    "words": [
+      "Curativo",
+      "Gaze",
+      "Esparadrapo",
+      "Atadura",
+      "Bandagem",
+      "Compressa"
+    ],
+    "hints": [
+      "Ferimento",
+      "Proteção",
+      "Kit",
+      "Atendimento"
+    ]
+  },
+  {
+    "theme": "Objetos de relógio e medição",
+    "words": [
+      "Relógio de pulso",
+      "Cronômetro",
+      "Ampulheta",
+      "Despertador",
+      "Temporizador",
+      "Relógio de parede"
+    ],
+    "hints": [
+      "Tempo",
+      "Contagem",
+      "Segundos",
+      "Horário"
+    ]
+  },
+  {
+    "theme": "Instrumentos de medição",
+    "words": [
+      "Régua",
+      "Trena",
+      "Paquímetro",
+      "Micrômetro",
+      "Fita métrica",
+      "Metro articulado"
+    ],
+    "hints": [
+      "Comprimento",
+      "Escala",
+      "Precisão",
+      "Medida"
+    ]
+  },
+  {
+    "theme": "Materiais metálicos",
+    "words": [
+      "Ferro",
+      "Aço",
+      "Alumínio",
+      "Cobre",
+      "Bronze",
+      "Latão"
+    ],
+    "hints": [
+      "Metal",
+      "Liga",
+      "Indústria",
+      "Peça"
+    ]
+  },
+  {
+    "theme": "Fontes de energia",
+    "words": [
+      "Energia solar",
+      "Energia eólica",
+      "Energia hidráulica",
+      "Energia nuclear",
+      "Energia térmica",
+      "Biomassa"
+    ],
+    "hints": [
+      "Eletricidade",
+      "Geração",
+      "Usina",
+      "Energia"
+    ]
+  },
+  {
+    "theme": "Equipamentos de segurança",
+    "words": [
+      "Capacete",
+      "Óculos de proteção",
+      "Luvas",
+      "Protetor auricular",
+      "Máscara",
+      "Bota de segurança"
+    ],
+    "hints": [
+      "Proteção",
+      "Trabalho",
+      "Risco",
+      "Equipamento"
+    ]
+  },
+  {
+    "theme": "Itens de acampamento",
+    "words": [
+      "Barraca",
+      "Saco de dormir",
+      "Isolante térmico",
+      "Lanterna",
+      "Fogareiro",
+      "Mochila cargueira"
+    ],
+    "hints": [
+      "Camping",
+      "Natureza",
+      "Equipamento",
+      "Noite"
+    ]
+  },
+  {
+    "theme": "Equipamentos de pesca",
+    "words": [
+      "Vara",
+      "Molinete",
+      "Carretilha",
+      "Anzol",
+      "Boia",
+      "Chumbada"
+    ],
+    "hints": [
+      "Pesca",
+      "Água",
+      "Linha",
+      "Peixe"
+    ]
+  },
+  {
+    "theme": "Acessórios de praia",
+    "words": [
+      "Guarda-sol",
+      "Cadeira de praia",
+      "Canga",
+      "Esteira",
+      "Cooler",
+      "Toalha de praia"
+    ],
+    "hints": [
+      "Areia",
+      "Sol",
+      "Verão",
+      "Passeio"
+    ]
+  },
+  {
+    "theme": "Equipamentos de mergulho",
+    "words": [
+      "Máscara",
+      "Snorkel",
+      "Nadadeira",
+      "Cilindro",
+      "Regulador",
+      "Roupa de neoprene"
+    ],
+    "hints": [
+      "Água",
+      "Mergulho",
+      "Equipamento",
+      "Mar"
+    ]
+  },
+  {
+    "theme": "Materiais de jardinagem",
+    "words": [
+      "Pá",
+      "Enxada",
+      "Rastelo",
+      "Regador",
+      "Tesoura de poda",
+      "Mangueira"
+    ],
+    "hints": [
+      "Jardim",
+      "Terra",
+      "Planta",
+      "Cuidado"
+    ]
+  },
+  {
+    "theme": "Plantio",
+    "words": [
+      "Semente",
+      "Muda",
+      "Bulbo",
+      "Estaca",
+      "Rizoma",
+      "Tubérculo"
+    ],
+    "hints": [
+      "Cultivo",
+      "Terra",
+      "Crescimento",
+      "Planta"
+    ]
+  },
+  {
+    "theme": "Tipos de vasos",
+    "words": [
+      "Vaso de barro",
+      "Vaso de plástico",
+      "Cachepô",
+      "Jardineira",
+      "Floreira",
+      "Vaso suspenso"
+    ],
+    "hints": [
+      "Planta",
+      "Decoração",
+      "Terra",
+      "Jardim"
+    ]
+  },
+  {
+    "theme": "Peças de xadrez",
+    "words": [
+      "Rei",
+      "Rainha",
+      "Torre",
+      "Bispo",
+      "Cavalo",
+      "Peão"
+    ],
+    "hints": [
+      "Tabuleiro",
+      "Movimento",
+      "Captura",
+      "Estratégia"
+    ]
+  },
+  {
+    "theme": "Monstros de fantasia",
+    "words": [
+      "Dragão",
+      "Grifo",
+      "Hidra",
+      "Minotauro",
+      "Troll",
+      "Basilisco"
+    ],
+    "hints": [
+      "Lenda",
+      "Criatura",
+      "Fantasia",
+      "Aventura"
+    ]
+  },
+  {
+    "theme": "Criaturas sobrenaturais",
+    "words": [
+      "Fantasma",
+      "Vampiro",
+      "Lobisomem",
+      "Zumbi",
+      "Múmia",
+      "Bruxa"
+    ],
+    "hints": [
+      "Mistério",
+      "Terror",
+      "Noite",
+      "História"
+    ]
+  },
+  {
+    "theme": "Personagens de contos",
+    "words": [
+      "Princesa",
+      "Cavaleiro",
+      "Fada",
+      "Feiticeiro",
+      "Gigante",
+      "Rei"
+    ],
+    "hints": [
+      "Castelo",
+      "Fantasia",
+      "Conto",
+      "Aventura"
+    ]
+  },
+  {
+    "theme": "Heróis de quadrinhos",
+    "words": [
+      "Batman",
+      "Superman",
+      "Homem-Aranha",
+      "Mulher-Maravilha",
+      "Homem de Ferro",
+      "Capitão América"
+    ],
+    "hints": [
+      "Herói",
+      "Quadrinhos",
+      "Vilão",
+      "Filme"
+    ]
+  },
+  {
+    "theme": "Personagens de Mario",
+    "words": [
+      "Mario",
+      "Luigi",
+      "Peach",
+      "Yoshi",
+      "Toad",
+      "Bowser"
+    ],
+    "hints": [
+      "Nintendo",
+      "Reino",
+      "Jogo",
+      "Fase"
+    ]
+  },
+  {
+    "theme": "Personagens de desenho clássico",
+    "words": [
+      "Pernalonga",
+      "Patolino",
+      "Piu-Piu",
+      "Frajola",
+      "Taz",
+      "Gaguinho"
+    ],
+    "hints": [
+      "Animação",
+      "Looney Tunes",
+      "Comédia",
+      "Desenho"
+    ]
+  },
+  {
+    "theme": "Pokémon iniciais",
+    "words": [
+      "Bulbasaur",
+      "Charmander",
+      "Squirtle",
+      "Chikorita",
+      "Cyndaquil",
+      "Totodile"
+    ],
+    "hints": [
+      "Treinador",
+      "Evolução",
+      "Pokébola",
+      "Jornada"
+    ]
+  },
+  {
+    "theme": "Pokémon elétricos",
+    "words": [
+      "Pikachu",
+      "Raichu",
+      "Jolteon",
+      "Electabuzz",
+      "Ampharos",
+      "Luxray"
+    ],
+    "hints": [
+      "Eletricidade",
+      "Batalha",
+      "Choque",
+      "Treinador"
+    ]
+  },
+  {
+    "theme": "Escolas e casas de magia",
+    "words": [
+      "Grifinória",
+      "Sonserina",
+      "Corvinal",
+      "Lufa-Lufa",
+      "Durmstrang",
+      "Beauxbatons"
+    ],
+    "hints": [
+      "Magia",
+      "Alunos",
+      "Bruxaria",
+      "Escola"
+    ]
+  },
+  {
+    "theme": "Objetos mágicos",
+    "words": [
+      "Varinha",
+      "Cajado",
+      "Amuleto",
+      "Grimório",
+      "Poção",
+      "Orbe"
+    ],
+    "hints": [
+      "Feitiço",
+      "Magia",
+      "Fantasia",
+      "Poder"
+    ]
+  },
+  {
+    "theme": "Mitologia grega",
+    "words": [
+      "Zeus",
+      "Poseidon",
+      "Hades",
+      "Atena",
+      "Apolo",
+      "Ártemis"
+    ],
+    "hints": [
+      "Deus",
+      "Olimpo",
+      "Mito",
+      "Grécia"
+    ]
+  },
+  {
+    "theme": "Dinossauros",
+    "words": [
+      "Tiranossauro",
+      "Tricerátopo",
+      "Estegossauro",
+      "Braquiossauro",
+      "Velociraptor",
+      "Anquilossauro"
+    ],
+    "hints": [
+      "Fóssil",
+      "Pré-história",
+      "Extinção",
+      "Réptil"
+    ]
+  },
+  {
+    "theme": "Civilizações antigas",
+    "words": [
+      "Egito antigo",
+      "Grécia antiga",
+      "Roma antiga",
+      "Mesopotâmia",
+      "Império Persa",
+      "Império Maia"
+    ],
+    "hints": [
+      "Antiguidade",
+      "Ruínas",
+      "História",
+      "Civilização"
+    ]
+  },
+  {
+    "theme": "Edificações religiosas",
+    "words": [
+      "Igreja",
+      "Catedral",
+      "Capela",
+      "Mesquita",
+      "Sinagoga",
+      "Mosteiro"
+    ],
+    "hints": [
+      "Fé",
+      "Arquitetura",
+      "Oração",
+      "Tradição"
+    ]
+  },
+  {
+    "theme": "Monumentos famosos",
+    "words": [
+      "Torre Eiffel",
+      "Big Ben",
+      "Coliseu",
+      "Cristo Redentor",
+      "Estátua da Liberdade",
+      "Taj Mahal"
+    ],
+    "hints": [
+      "Turismo",
+      "Fotografia",
+      "Monumento",
+      "História"
+    ]
+  },
+  {
+    "theme": "Capitais brasileiras",
+    "words": [
+      "São Paulo",
+      "Rio de Janeiro",
+      "Belo Horizonte",
+      "Curitiba",
+      "Salvador",
+      "Recife"
+    ],
+    "hints": [
+      "Brasil",
+      "Cidade",
+      "Turismo",
+      "Capital"
+    ]
+  },
+  {
+    "theme": "Capitais europeias",
+    "words": [
+      "Paris",
+      "Londres",
+      "Roma",
+      "Madri",
+      "Lisboa",
+      "Berlim"
+    ],
+    "hints": [
+      "Europa",
+      "Viagem",
+      "Capital",
+      "Turismo"
+    ]
+  },
+  {
+    "theme": "Países sul-americanos",
+    "words": [
+      "Brasil",
+      "Argentina",
+      "Uruguai",
+      "Chile",
+      "Colômbia",
+      "Peru"
+    ],
+    "hints": [
+      "América do Sul",
+      "Fronteira",
+      "Cultura",
+      "País"
+    ]
+  },
+  {
+    "theme": "Países asiáticos",
+    "words": [
+      "Japão",
+      "China",
+      "Coreia do Sul",
+      "Vietnã",
+      "Tailândia",
+      "Índia"
+    ],
+    "hints": [
+      "Ásia",
+      "Cultura",
+      "Viagem",
+      "País"
+    ]
+  },
+  {
+    "theme": "Ilhas famosas",
+    "words": [
+      "Sicília",
+      "Sardenha",
+      "Córsega",
+      "Creta",
+      "Chipre",
+      "Malta"
+    ],
+    "hints": [
+      "Mediterrâneo",
+      "Ilha",
+      "Costa",
+      "Viagem"
+    ]
+  },
+  {
+    "theme": "Idiomas latinos",
+    "words": [
+      "Português",
+      "Espanhol",
+      "Italiano",
+      "Francês",
+      "Romeno",
+      "Catalão"
+    ],
+    "hints": [
+      "Latim",
+      "Gramática",
+      "Idioma",
+      "Comunicação"
+    ]
+  },
+  {
+    "theme": "Moedas internacionais",
+    "words": [
+      "Real",
+      "Dólar",
+      "Euro",
+      "Libra",
+      "Iene",
+      "Franco suíço"
+    ],
+    "hints": [
+      "Câmbio",
+      "Dinheiro",
+      "Economia",
+      "Pagamento"
+    ]
+  },
+  {
+    "theme": "Formas de pagamento",
+    "words": [
+      "Dinheiro",
+      "Pix",
+      "Cartão de crédito",
+      "Cartão de débito",
+      "Boleto",
+      "Transferência"
+    ],
+    "hints": [
+      "Compra",
+      "Valor",
+      "Pagamento",
+      "Cliente"
+    ]
+  },
+  {
+    "theme": "Transações bancárias",
+    "words": [
+      "Depósito",
+      "Saque",
+      "Transferência",
+      "Pagamento",
+      "Aplicação",
+      "Resgate"
+    ],
+    "hints": [
+      "Banco",
+      "Conta",
+      "Dinheiro",
+      "Saldo"
+    ]
+  },
+  {
+    "theme": "Tipos de documentos",
+    "words": [
+      "Contrato",
+      "Recibo",
+      "Nota fiscal",
+      "Certidão",
+      "Declaração",
+      "Procuração"
+    ],
+    "hints": [
+      "Assinatura",
+      "Papel",
+      "Registro",
+      "Documento"
+    ]
+  },
+  {
+    "theme": "Utensílios de bar",
+    "words": [
+      "Coqueteleira",
+      "Dosador",
+      "Socador",
+      "Coador",
+      "Colher bailarina",
+      "Abridor"
+    ],
+    "hints": [
+      "Bebida",
+      "Balcão",
+      "Preparo",
+      "Barman"
+    ]
+  },
+  {
+    "theme": "Bebidas alcoólicas",
+    "words": [
+      "Vinho",
+      "Cerveja",
+      "Vodca",
+      "Gin",
+      "Rum",
+      "Uísque"
+    ],
+    "hints": [
+      "Copo",
+      "Bar",
+      "Brinde",
+      "Álcool"
+    ]
+  },
+  {
+    "theme": "Tipos de vinho",
+    "words": [
+      "Merlot",
+      "Cabernet Sauvignon",
+      "Malbec",
+      "Pinot Noir",
+      "Chardonnay",
+      "Sauvignon Blanc"
+    ],
+    "hints": [
+      "Uva",
+      "Taça",
+      "Vinícola",
+      "Safra"
+    ]
+  },
+  {
+    "theme": "Equipamentos de churrasco",
+    "words": [
+      "Espeto",
+      "Grelha",
+      "Pegador",
+      "Faca de churrasco",
+      "Tábua de corte",
+      "Acendedor"
+    ],
+    "hints": [
+      "Brasa",
+      "Carne",
+      "Preparo",
+      "Churrasqueira"
+    ]
+  },
+  {
+    "theme": "Sorvetes de frutas",
+    "words": [
+      "Morango",
+      "Limão",
+      "Maracujá",
+      "Manga",
+      "Abacaxi",
+      "Uva"
+    ],
+    "hints": [
+      "Fruta",
+      "Gelado",
+      "Sabor",
+      "Sorveteria"
+    ]
+  },
+  {
+    "theme": "Tipos de chocolate",
+    "words": [
+      "Ao leite",
+      "Amargo",
+      "Meio amargo",
+      "Branco",
+      "Ruby",
+      "Recheado"
+    ],
+    "hints": [
+      "Cacau",
+      "Barra",
+      "Doce",
+      "Confeitaria"
+    ]
+  },
+  {
+    "theme": "Recheios de pizza",
+    "words": [
+      "Calabresa",
+      "Marguerita",
+      "Portuguesa",
+      "Frango com catupiry",
+      "Quatro queijos",
+      "Pepperoni"
+    ],
+    "hints": [
+      "Forno",
+      "Fatia",
+      "Pizzaria",
+      "Cobertura"
+    ]
+  },
+  {
+    "theme": "Tipos de sopa",
+    "words": [
+      "Caldo verde",
+      "Canja",
+      "Minestrone",
+      "Sopa de legumes",
+      "Creme de abóbora",
+      "Sopa de cebola"
+    ],
+    "hints": [
+      "Colher",
+      "Caldo",
+      "Tigela",
+      "Quente"
+    ]
+  },
+  {
+    "theme": "Temperos secos",
+    "words": [
+      "Orégano",
+      "Páprica",
+      "Cominho",
+      "Cúrcuma",
+      "Pimenta-do-reino",
+      "Canela"
+    ],
+    "hints": [
+      "Aroma",
+      "Pó",
+      "Receita",
+      "Condimento"
+    ]
+  },
+  {
+    "theme": "Óleos culinários",
+    "words": [
+      "Azeite",
+      "Óleo de soja",
+      "Óleo de girassol",
+      "Óleo de canola",
+      "Óleo de milho",
+      "Óleo de coco"
+    ],
+    "hints": [
+      "Cozinha",
+      "Gordura",
+      "Garrafa",
+      "Preparo"
+    ]
+  },
+  {
+    "theme": "Cortes de legumes",
+    "words": [
+      "Cubos",
+      "Rodelas",
+      "Julienne",
+      "Tiras",
+      "Palitos",
+      "Fatias"
+    ],
+    "hints": [
+      "Faca",
+      "Tábua",
+      "Corte",
+      "Preparo"
+    ]
+  },
+  {
+    "theme": "Tipos de ovos preparados",
+    "words": [
+      "Omelete",
+      "Ovo frito",
+      "Ovo mexido",
+      "Ovo cozido",
+      "Ovo poché",
+      "Ovo mollet"
+    ],
+    "hints": [
+      "Gema",
+      "Clara",
+      "Café da manhã",
+      "Preparo"
+    ]
+  },
+  {
+    "theme": "Acessórios de escritório",
+    "words": [
+      "Clipes",
+      "Grampos",
+      "Elásticos",
+      "Prendedor de papel",
+      "Pasta",
+      "Envelope"
+    ],
+    "hints": [
+      "Documento",
+      "Organização",
+      "Mesa",
+      "Papel"
+    ]
+  },
+  {
+    "theme": "Móveis de quarto",
+    "words": [
+      "Cama",
+      "Criado-mudo",
+      "Cômoda",
+      "Guarda-roupa",
+      "Penteadeira",
+      "Baú"
+    ],
+    "hints": [
+      "Quarto",
+      "Madeira",
+      "Móvel",
+      "Organização"
+    ]
+  },
+  {
+    "theme": "Equipamentos de piscina",
+    "words": [
+      "Boia",
+      "Prancha",
+      "Espaguete",
+      "Óculos de natação",
+      "Touca",
+      "Nadadeira"
+    ],
+    "hints": [
+      "Piscina",
+      "Água",
+      "Natação",
+      "Treino"
+    ]
+  },
+  {
+    "theme": "Peças de bicicleta",
+    "words": [
+      "Guidão",
+      "Selim",
+      "Pedal",
+      "Corrente",
+      "Cassete",
+      "Câmbio"
+    ],
+    "hints": [
+      "Bicicleta",
+      "Oficina",
+      "Pedalada",
+      "Ajuste"
+    ]
+  },
+  {
+    "theme": "Tipos de transporte de carga",
+    "words": [
+      "Caminhão",
+      "Furgão",
+      "Carreta",
+      "Trem de carga",
+      "Navio cargueiro",
+      "Avião cargueiro"
+    ],
+    "hints": [
+      "Carga",
+      "Entrega",
+      "Logística",
+      "Frete"
+    ]
+  },
+  {
+    "theme": "Placas e trânsito",
+    "words": [
+      "Semáforo",
+      "Faixa de pedestres",
+      "Rotatória",
+      "Lombada",
+      "Radar",
+      "Sinal de pare"
+    ],
+    "hints": [
+      "Trânsito",
+      "Rua",
+      "Motorista",
+      "Segurança"
+    ]
+  },
+  {
+    "theme": "Tipos de estrada",
+    "words": [
+      "Rodovia",
+      "Avenida",
+      "Rua",
+      "Estrada de terra",
+      "Via expressa",
+      "Travessa"
+    ],
+    "hints": [
+      "Trajeto",
+      "Veículo",
+      "Caminho",
+      "Mapa"
+    ]
   }
 ]
