@@ -1,20 +1,7 @@
 import { useState } from 'react'
 import { RevealButton, DiscussionTimer, FinalReveal, GameMark } from '../RoundControls'
 
-const packs = [
-  ['Astronomia', ['Sol', 'Lua', 'Planeta', 'Estrela', 'Cometa', 'Asteroide'], ['Órbita', 'Eclipse']],
-  ['Música', ['Violão', 'Guitarra', 'Baixo', 'Violino', 'Piano', 'Harpa'], ['Cordas', 'Melodia']],
-  ['Animais', ['Leão', 'Tigre', 'Onça', 'Leopardo', 'Pantera', 'Guepardo'], ['Caçador', 'Felino']],
-  ['Gastronomia', ['Pizza', 'Lasanha', 'Ravióli', 'Espaguete', 'Nhoque', 'Canelone'], ['Massa', 'Molho']],
-  ['Transporte', ['Trem', 'Metrô', 'Bonde', 'Monotrilho', 'VLT', 'Funicular'], ['Trilhos', 'Estação']],
-  ['Praia', ['Onda', 'Maré', 'Concha', 'Areia', 'Coral', 'Recife'], ['Oceano', 'Litoral']],
-  ['Esportes', ['Futebol', 'Basquete', 'Vôlei', 'Handebol', 'Tênis', 'Rúgbi'], ['Bola', 'Competição']],
-  ['Clima', ['Chuva', 'Neve', 'Granizo', 'Neblina', 'Geada', 'Orvalho'], ['Temperatura', 'Umidade']],
-  ['Cozinha', ['Garfo', 'Colher', 'Faca', 'Espátula', 'Concha', 'Pegador'], ['Utensílio', 'Metal']],
-  ['Frutas', ['Laranja', 'Limão', 'Tangerina', 'Toranja', 'Lima', 'Cidra'], ['Casca', 'Suco']],
-  ['Cinema', ['Ator', 'Diretor', 'Roteirista', 'Produtor', 'Editor', 'Figurante'], ['Filme', 'Gravação']],
-  ['Escola', ['Lápis', 'Caneta', 'Giz', 'Marcador', 'Lapiseira', 'Pincel'], ['Escrita', 'Traço']],
-] as const
+import packs from './words.json'
 
 export const MAX_PAIR_PLAYERS = 14
 type Card = { role: 'pair' | 'impostor'; word: string }
@@ -33,7 +20,7 @@ export function createHiddenPairsRound(players: readonly string[], previousPack 
   if (players.length < 3 || players.length > MAX_PAIR_PLAYERS) throw new RangeError('Quantidade inválida de jogadores')
   const impostors = players.length % 2 === 0 ? 2 : 1
   const packIndex = shuffle(packs.map((_, i) => i).filter(i => i !== previousPack))[0]
-  const [, words, hints] = packs[packIndex]
+  const { words, hints } = packs[packIndex]
   const cards: Card[] = []
   for (const word of shuffle(words).slice(0, (players.length - impostors) / 2)) {
     cards.push({ role: 'pair', word }, { role: 'pair', word })
@@ -93,7 +80,7 @@ export default function HiddenPairs({ players, holdToReveal, timerSeconds, reduc
     </section>}
     {phase === 'result' && <section className="panel round-panel result-panel">
       <h1>Duplas verdadeiras</h1>
-      <p className="muted">Tema: {packs[round.packIndex][0]}</p>
+      <p className="muted">Tema: {packs[round.packIndex].theme}</p>
       {pairWords.map(word => <div className="secret" key={word}><p className="muted">{word}</p><p className="secret-value">{round.players.filter((_, i) => round.cards[i].role === 'pair' && round.cards[i].word === word).join(' + ')}</p></div>)}
       <h2>Impostores</h2>
       {round.players.map((player, i) => round.cards[i].role === 'impostor' ? <div className="secret" key={player}><p>{player}</p><p className="muted">Dica: {round.cards[i].word}</p></div> : null)}
