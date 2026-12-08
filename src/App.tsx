@@ -46,7 +46,7 @@ export default function App() {
   const [players, setPlayers] = useState<string[]>(loadPlayers)
   const [name, setName] = useState('')
   const [hiddenPairsActive, setHiddenPairsActive] = useState(false)
-  const [selectedMode, setSelectedMode] = useState<"classic" | "pairs">("classic")
+  const [selectedMode, setSelectedMode] = useState<"classic" | "pairs" | null>(null)
   const [error, setError] = useState('')
   const inputRef = useRef<HTMLInputElement>(null)
   const [game, setGame] = useState<GameState>({ phase: 'setup' })
@@ -72,7 +72,7 @@ export default function App() {
   useEffect(() => {
     screenRef.current?.focus({ preventScroll: true })
     window.scrollTo(0, 0)
-  }, [screenIdentity])
+  }, [screenIdentity, selectedMode, hiddenPairsActive])
 
   function vibrate(): void {
     if (settings.haptics && typeof navigator.vibrate === 'function') {
@@ -178,7 +178,30 @@ export default function App() {
     })
   }
 
-  if (hiddenPairsActive) return <HiddenPairs players={players} holdToReveal={settings.holdToReveal} timerSeconds={settings.timerSeconds} reduceMotion={settings.reduceMotion} onExit={() => setHiddenPairsActive(false)} />
+  if (selectedMode === null) {
+    return (
+      <main ref={screenRef} tabIndex={-1} className="setup setup-home">
+        <header className="home-hero">
+          <div className="brand"><GameMark kind="eye" /><div><p className="eyebrow">JOGOS DE DEDUÇÃO SOCIAL</p><h1>Escolha o jogo<span className="brand-dot">.</span></h1></div></div>
+          <p className="muted">Jogue com amigos usando um único celular.</p>
+        </header>
+        {updateWorker && <div className="update-notice"><span>Nova versão disponível.</span><button type="button" className="secondary" onClick={() => applyUpdate(updateWorker)}>Atualizar</button></div>}
+        <section className="panel">
+          <h2>Impostor Clássico</h2>
+          <p className="muted">Uma palavra. Um infiltrado. Descubra quem está blefando.</p>
+          <button type="button" className="primary full-width" onClick={() => setSelectedMode("classic")}>Jogar Impostor Clássico</button>
+        </section>
+        <section className="panel">
+          <h2>Duplas Secretas</h2>
+          <p className="muted">Encontre seu parceiro e descubra os impostores.</p>
+          <button type="button" className="primary full-width" onClick={() => setSelectedMode("pairs")}>Jogar Duplas Secretas</button>
+        </section>
+        <VersionFooter />
+      </main>
+    )
+  }
+
+  if (hiddenPairsActive) return <HiddenPairs players={players} holdToReveal={settings.holdToReveal} timerSeconds={settings.timerSeconds} reduceMotion={settings.reduceMotion} onExit={() => { setHiddenPairsActive(false); setSelectedMode(null) }} />
 
   if (game.phase === 'handoff' || game.phase === 'card') {
     const { round, playerIndex } = game
@@ -274,12 +297,12 @@ export default function App() {
           <GameMark kind="eye" />
           <div>
             <p className="eyebrow">DEDUÇÃO SOCIAL</p>
-            <h1>Impostor<span className="brand-dot">.</span></h1>
+            <h1>{selectedMode === "pairs" ? "Duplas Secretas" : "Impostor"}<span className="brand-dot">.</span></h1>
           </div>
         </div>
-        <p className="hero-tagline">Uma palavra. Um infiltrado.</p>
-        <p className="muted">Descubra quem está blefando.</p>
-        <div className="hero-meta"><span>3+ jogadores</span><span>Um celular</span><span>Offline após carregar</span></div>
+        <p className="hero-tagline">{selectedMode === "pairs" ? "Encontre sua dupla." : "Uma palavra. Um infiltrado."}</p>
+        <p className="muted">{selectedMode === "pairs" ? "Palavras relacionadas, parceiros ocultos e impostores." : "Descubra quem está blefando."}</p>
+        <div className="hero-meta"><span>{selectedMode === "pairs" ? "3–14 jogadores" : "3+ jogadores"}</span><span>Um celular</span><span>Offline após carregar</span></div>
       </header>
 
       {updateWorker && (
@@ -288,14 +311,7 @@ export default function App() {
           <button className="secondary" type="button" onClick={() => applyUpdate(updateWorker)}>Atualizar</button>
         </div>
       )}
-      <section className="panel" aria-label="Escolha do jogo">
-        <h2>Escolha o jogo</h2>
-        <div className="input-row">
-          <button type="button" className={selectedMode === "classic" ? "primary" : "secondary"} aria-pressed={selectedMode === "classic"} onClick={() => setSelectedMode("classic")}>Impostor Clássico</button>
-          <button type="button" className={selectedMode === "pairs" ? "primary" : "secondary"} aria-pressed={selectedMode === "pairs"} onClick={() => setSelectedMode("pairs")}>Duplas Secretas</button>
-        </div>
-        <p className="muted">{selectedMode === "classic" ? "Descubra quem está blefando." : "Encontre seu parceiro e descubra os impostores. De 3 a 14 jogadores."}</p>
-      </section>
+      <button type="button" className="secondary full-width" onClick={() => setSelectedMode(null)}>← Menu de jogos</button>
       <section className="panel" aria-labelledby="players-heading">
         <div className="section-heading">
           <h2 id="players-heading">Jogadores</h2>
@@ -356,6 +372,7 @@ export default function App() {
               : `Adicione mais ${missingPlayers} jogadores.`}
         </p>
       </section>
+      {selectedMode === "classic" && <>
       <CategoriesPanel settings={settings} onChange={setSettings} />
       <SettingsPanel settings={settings} collection={collection} onChange={setSettings} />
       <button type="button" className="secondary full-width advanced-toggle" aria-expanded={advancedOpen} aria-controls="advanced-options" onClick={() => setAdvancedOpen(current => !current)}>
@@ -377,6 +394,8 @@ export default function App() {
           {showStats && <StatsPanel collection={collection} onChange={setCollection} />}
         </>}
       </section>
+      </>}
+      {selectedMode === "pairs" && <section className="panel"><h2>Como jogar</h2><p className="muted">Cada dupla recebe a mesma palavra. Os impostores recebem dicas diferentes sobre o mesmo tema. Discutam e encontrem seus parceiros.</p><p className="status">{players.length > MAX_PAIR_PLAYERS ? "Limite de 14 jogadores." : players.length >= MIN_PLAYERS ? ((players.length - (players.length % 2 === 0 ? 2 : 1)) / 2) + " dupla(s) · " + (players.length % 2 === 0 ? 2 : 1) + " impostor(es)" : "Adicione pelo menos 3 jogadores."}</p></section>}
       <div className="start-dock">
         <div className="dock-meta"><span>{players.length} jogadores</span><span>{selectedMode === "pairs" ? "Duplas Secretas" : pool.length + " palavras elegíveis"}</span></div>
         <button type="button" className="primary full-width start-button" disabled={missingPlayers > 0 || (selectedMode === "pairs" ? players.length > MAX_PAIR_PLAYERS : pool.length === 0)} onClick={selectedMode === "pairs" ? () => setHiddenPairsActive(true) : startRound}>
