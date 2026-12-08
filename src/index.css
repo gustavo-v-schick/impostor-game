@@ -163,3 +163,9 @@ button[aria-pressed="true"] { border-color:var(--accent); color:var(--accent); b
 .advanced-selection .check-option { margin:0; }
 .advanced-selection .check-option + .check-option { border-top:1px solid var(--border); }
 .categories-panel .category-options { margin-top:12px; }
+
+
+/* Compact navigation within an individual game. */
+.game-back { display:inline-flex; align-items:center; gap:8px; min-height:44px; width:fit-content; margin:0 0 14px; padding:0 6px; border:0; border-radius:8px; background:transparent; color:var(--muted); font-size:.85rem; font-weight:650; }
+.game-back svg { flex:none; width:18px; height:18px; }
+.game-back:hover { color:var(--accent); }
