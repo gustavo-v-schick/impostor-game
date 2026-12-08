@@ -6,6 +6,7 @@ export { MAX_PAIR_PLAYERS } from './round'
 
 type Props = {
   players: string[]
+  themes: string[]
   impostors: number
   revealRole: boolean
   holdToReveal: boolean
@@ -14,8 +15,8 @@ type Props = {
   onExit: () => void
 }
 
-export default function HiddenPairs({ players, impostors, revealRole, holdToReveal, timerSeconds, reduceMotion, onExit }: Props) {
-  const [round, setRound] = useState(() => createHiddenPairsRound(players, -1, impostors))
+export default function HiddenPairs({ players, themes, impostors, revealRole, holdToReveal, timerSeconds, reduceMotion, onExit }: Props) {
+  const [round, setRound] = useState(() => createHiddenPairsRound(players, -1, impostors, themes))
   const [phase, setPhase] = useState<'handoff' | 'card' | 'playing' | 'result'>('handoff')
   const [index, setIndex] = useState(0)
   const card = round.cards[index]
@@ -25,7 +26,7 @@ export default function HiddenPairs({ players, impostors, revealRole, holdToReve
     else { setIndex(index + 1); setPhase('handoff') }
   }
   function restart() {
-    setRound(createHiddenPairsRound(players, round.packIndex, impostors))
+    setRound(createHiddenPairsRound(players, round.packIndex, impostors, themes))
     setIndex(0)
     setPhase('handoff')
   }
@@ -62,7 +63,8 @@ export default function HiddenPairs({ players, impostors, revealRole, holdToReve
       <h2>Impostores</h2>
       {round.players.map((player, i) => round.cards[i].role === 'impostor' ? <div className="secret" key={player}><p>{player}</p><p className="muted">Dica: {round.cards[i].word}</p></div> : null)}
       <button className="primary full-width" onClick={restart}>Nova rodada</button>
+      <button className="secondary full-width" onClick={onExit}>Alterar temas e jogadores</button>
     </section>}
-    <button className="secondary full-width" onClick={exit}>{phase === 'result' ? 'Voltar aos jogos' : 'Cancelar rodada'}</button>
+    <button className="secondary full-width" onClick={exit}>{phase === 'result' ? 'Voltar à preparação' : 'Cancelar rodada'}</button>
   </main>
 }
