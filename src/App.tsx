@@ -11,6 +11,8 @@ import { loadCollection, saveCollection, recordCompleted } from './game/collecti
 import { CollectionPanel, RoundFeedback, StatsPanel } from './CollectionPanel'
 import { playSound } from './sound'
 import HiddenPairs, { MAX_PAIR_PLAYERS } from './hidden-pairs/HiddenPairs'
+import PairSettingsPanel, { loadPairSettings, savePairSettings } from './hidden-pairs/PairSettingsPanel'
+import { effectiveImpostorCount } from './hidden-pairs/round'
 
 const MIN_PLAYERS = 3
 const MAX_NAME_LENGTH = 40
@@ -46,6 +48,9 @@ export default function App() {
   const [players, setPlayers] = useState<string[]>(loadPlayers)
   const [name, setName] = useState('')
   const [hiddenPairsActive, setHiddenPairsActive] = useState(false)
+  const [pairSettings, setPairSettings] = useState(loadPairSettings)
+  const pairImpostors = effectiveImpostorCount(players.length, pairSettings.impostors)
+  useEffect(() => savePairSettings(pairSettings), [pairSettings])
   const [selectedMode, setSelectedMode] = useState<"classic" | "pairs" | null>(null)
   const [error, setError] = useState('')
   const inputRef = useRef<HTMLInputElement>(null)
@@ -201,7 +206,7 @@ export default function App() {
     )
   }
 
-  if (hiddenPairsActive) return <HiddenPairs players={players} holdToReveal={settings.holdToReveal} timerSeconds={settings.timerSeconds} reduceMotion={settings.reduceMotion} onExit={() => { setHiddenPairsActive(false); setSelectedMode(null) }} />
+  if (hiddenPairsActive) return <HiddenPairs players={players} impostors={pairImpostors} revealRole={pairSettings.revealRole} holdToReveal={pairSettings.holdToReveal} timerSeconds={pairSettings.timerSeconds} reduceMotion={settings.reduceMotion} onExit={() => { setHiddenPairsActive(false); setSelectedMode(null) }} />
 
   if (game.phase === 'handoff' || game.phase === 'card') {
     const { round, playerIndex } = game
@@ -395,7 +400,8 @@ export default function App() {
         </>}
       </section>
       </>}
-      {selectedMode === "pairs" && <section className="panel"><h2>Como jogar</h2><p className="muted">Cada dupla recebe a mesma palavra. Os impostores recebem dicas diferentes sobre o mesmo tema. Discutam e encontrem seus parceiros.</p><p className="status">{players.length > MAX_PAIR_PLAYERS ? "Limite de 14 jogadores." : players.length >= MIN_PLAYERS ? ((players.length - (players.length % 2 === 0 ? 2 : 1)) / 2) + " dupla(s) · " + (players.length % 2 === 0 ? 2 : 1) + " impostor(es)" : "Adicione pelo menos 3 jogadores."}</p></section>}
+      {selectedMode === "pairs" && <section className="panel"><h2>Como jogar</h2><p className="muted">Cada dupla recebe a mesma palavra. Os impostores recebem dicas diferentes sobre o mesmo tema. Discutam e encontrem seus parceiros.</p><p className="status">{players.length > MAX_PAIR_PLAYERS ? "Limite de 14 jogadores." : players.length >= MIN_PLAYERS ? ((players.length - pairImpostors) / 2) + " dupla(s) · " + pairImpostors + " impostor(es)" : "Adicione pelo menos 3 jogadores."}</p></section>}
+      {selectedMode === "pairs" && <PairSettingsPanel playerCount={players.length} settings={pairSettings} onChange={setPairSettings} />}
       <div className="start-dock">
         <div className="dock-meta"><span>{players.length} jogadores</span><span>{selectedMode === "pairs" ? "Duplas Secretas" : pool.length + " palavras elegíveis"}</span></div>
         <button type="button" className="primary full-width start-button" disabled={missingPlayers > 0 || (selectedMode === "pairs" ? players.length > MAX_PAIR_PLAYERS : pool.length === 0)} onClick={selectedMode === "pairs" ? () => setHiddenPairsActive(true) : startRound}>
