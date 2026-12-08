@@ -293,6 +293,7 @@ export default function App() {
   return (
     <main ref={screenRef} tabIndex={-1} className="setup setup-home">
       <header className="home-hero">
+        <button type="button" className="game-back" onClick={() => setSelectedMode(null)}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7M5 12h14" /></svg>Menu de jogos</button>
         <div className="brand">
           <GameMark kind="eye" />
           <div>
@@ -311,7 +312,6 @@ export default function App() {
           <button className="secondary" type="button" onClick={() => applyUpdate(updateWorker)}>Atualizar</button>
         </div>
       )}
-      <button type="button" className="secondary full-width" onClick={() => setSelectedMode(null)}>← Menu de jogos</button>
       <section className="panel" aria-labelledby="players-heading">
         <div className="section-heading">
           <h2 id="players-heading">Jogadores</h2>
