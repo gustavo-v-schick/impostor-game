@@ -2,16 +2,17 @@ import packs from './words.json'
 
 export const MAX_PAIR_PLAYERS = 14
 export const TIMER_OPTIONS = [0, 60, 120, 180, 300] as const
-export type PairSettings = { impostors: number; timerSeconds: number; holdToReveal: boolean; revealRole: boolean }
-export const DEFAULT_PAIR_SETTINGS: PairSettings = { impostors: 0, timerSeconds: 0, holdToReveal: true, revealRole: true }
+export const PAIR_THEMES = packs.map(p => p.theme).sort((a, b) => a.localeCompare(b, 'pt-BR'))
+export type PairSettings = { themes: string[]; impostors: number; timerSeconds: number; holdToReveal: boolean; revealRole: boolean }
+export const DEFAULT_PAIR_SETTINGS: PairSettings = { themes: [], impostors: 0, timerSeconds: 0, holdToReveal: true, revealRole: true }
 
-export function validImpostorCounts(playerCount: number): number[] {
+export function validImpostorCounts(playerCount: number, themes: readonly string[] = []): number[] {
   if (!Number.isInteger(playerCount) || playerCount < 3 || playerCount > MAX_PAIR_PLAYERS) return []
-  return [1, 2, 3, 4].filter(n => playerCount - n >= 2 && (playerCount - n) % 2 === 0 && packs.some(p => p.words.length >= (playerCount - n) / 2 && p.hints.length >= n))
+  return [1, 2, 3, 4].filter(n => playerCount - n >= 2 && (playerCount - n) % 2 === 0 && packs.some(p => (!themes.length || themes.includes(p.theme)) && p.words.length >= (playerCount - n) / 2 && p.hints.length >= n))
 }
 
-export function effectiveImpostorCount(playerCount: number, preference: number): number {
-  const valid = validImpostorCounts(playerCount)
+export function effectiveImpostorCount(playerCount: number, preference: number, themes: readonly string[] = []): number {
+  const valid = validImpostorCounts(playerCount, themes)
   return valid.includes(preference) ? preference : valid[0] ?? 0
 }
 
@@ -27,12 +28,12 @@ function shuffle<T>(values: readonly T[]): T[] {
   return result
 }
 
-export function createHiddenPairsRound(players: readonly string[], previousPack = -1, impostorPreference = 0): Round {
-  const impostors = effectiveImpostorCount(players.length, impostorPreference)
-  if (!impostors) throw new RangeError('Quantidade inválida de jogadores')
+export function createHiddenPairsRound(players: readonly string[], previousPack = -1, impostorPreference = 0, themes: readonly string[] = []): Round {
+  const impostors = effectiveImpostorCount(players.length, impostorPreference, themes)
+  if (!impostors) throw new RangeError('Não há temas compatíveis com a quantidade de jogadores')
   if (impostorPreference !== 0 && impostors !== impostorPreference) throw new RangeError('Quantidade inválida de impostores')
   const pairCount = (players.length - impostors) / 2
-  const eligible = packs.map((_, i) => i).filter(i => packs[i].words.length >= pairCount && packs[i].hints.length >= impostors)
+  const eligible = packs.map((_, i) => i).filter(i => (!themes.length || themes.includes(packs[i].theme)) && packs[i].words.length >= pairCount && packs[i].hints.length >= impostors)
   const fresh = eligible.filter(i => i !== previousPack)
   const packIndex = shuffle(fresh.length ? fresh : eligible)[0]
   const { words, hints, theme } = packs[packIndex]
