@@ -1,44 +1,21 @@
 import { useState } from 'react'
 import { RevealButton, DiscussionTimer, FinalReveal, GameMark } from '../RoundControls'
 
-import packs from './words.json'
-
-export const MAX_PAIR_PLAYERS = 14
-type Card = { role: 'pair' | 'impostor'; word: string }
-type Round = { players: string[]; cards: Card[]; startingPlayer: string; packIndex: number }
-
-function shuffle<T>(values: readonly T[]): T[] {
-  const result = [...values]
-  for (let i = result.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1))
-    ;[result[i], result[j]] = [result[j], result[i]]
-  }
-  return result
-}
-
-export function createHiddenPairsRound(players: readonly string[], previousPack = -1): Round {
-  if (players.length < 3 || players.length > MAX_PAIR_PLAYERS) throw new RangeError('Quantidade inválida de jogadores')
-  const impostors = players.length % 2 === 0 ? 2 : 1
-  const packIndex = shuffle(packs.map((_, i) => i).filter(i => i !== previousPack))[0]
-  const { words, hints } = packs[packIndex]
-  const cards: Card[] = []
-  for (const word of shuffle(words).slice(0, (players.length - impostors) / 2)) {
-    cards.push({ role: 'pair', word }, { role: 'pair', word })
-  }
-  for (const word of shuffle(hints).slice(0, impostors)) cards.push({ role: 'impostor', word })
-  return { players: [...players], cards: shuffle(cards), startingPlayer: shuffle(players)[0], packIndex }
-}
+import { createHiddenPairsRound } from './round'
+export { MAX_PAIR_PLAYERS } from './round'
 
 type Props = {
   players: string[]
+  impostors: number
+  revealRole: boolean
   holdToReveal: boolean
   timerSeconds: number
   reduceMotion: boolean
   onExit: () => void
 }
 
-export default function HiddenPairs({ players, holdToReveal, timerSeconds, reduceMotion, onExit }: Props) {
-  const [round, setRound] = useState(() => createHiddenPairsRound(players))
+export default function HiddenPairs({ players, impostors, revealRole, holdToReveal, timerSeconds, reduceMotion, onExit }: Props) {
+  const [round, setRound] = useState(() => createHiddenPairsRound(players, -1, impostors))
   const [phase, setPhase] = useState<'handoff' | 'card' | 'playing' | 'result'>('handoff')
   const [index, setIndex] = useState(0)
   const card = round.cards[index]
@@ -48,7 +25,7 @@ export default function HiddenPairs({ players, holdToReveal, timerSeconds, reduc
     else { setIndex(index + 1); setPhase('handoff') }
   }
   function restart() {
-    setRound(createHiddenPairsRound(players, round.packIndex))
+    setRound(createHiddenPairsRound(players, round.packIndex, impostors))
     setIndex(0)
     setPhase('handoff')
   }
@@ -65,9 +42,9 @@ export default function HiddenPairs({ players, holdToReveal, timerSeconds, reduc
     </section>}
     {phase === 'card' && <section className="panel round-panel private-panel">
       <h2 className="player-name">{round.players[index]}</h2>
-      <div className={'secret role-card ' + (card.role === 'impostor' ? 'role-impostor' : 'role-civil')}>
-        <p className="role-label">{card.role === 'impostor' ? 'Você é impostor' : 'Você tem uma dupla'}</p>
-        <p className="muted">{card.role === 'impostor' ? 'Sua dica' : 'Sua palavra'}</p><p className="secret-value">{card.word}</p>
+      <div className={'secret role-card ' + (revealRole && card.role === 'impostor' ? 'role-impostor' : 'role-civil')}>
+        <p className="role-label">{!revealRole ? 'Sua informação secreta' : card.role === 'impostor' ? 'Você é impostor' : 'Você tem uma dupla'}</p>
+        <p className="muted">{revealRole && card.role === 'impostor' ? 'Sua dica' : 'Sua palavra'}</p><p className="secret-value">{card.word}</p>
       </div>
       <button className="primary full-width" onClick={next}>{index + 1 === players.length ? 'Ocultar e começar' : 'Ocultar e passar'}</button>
     </section>}
@@ -80,7 +57,7 @@ export default function HiddenPairs({ players, holdToReveal, timerSeconds, reduc
     </section>}
     {phase === 'result' && <section className="panel round-panel result-panel">
       <h1>Duplas verdadeiras</h1>
-      <p className="muted">Tema: {packs[round.packIndex].theme}</p>
+      <p className="muted">Tema: {round.theme}</p>
       {pairWords.map(word => <div className="secret" key={word}><p className="muted">{word}</p><p className="secret-value">{round.players.filter((_, i) => round.cards[i].role === 'pair' && round.cards[i].word === word).join(' + ')}</p></div>)}
       <h2>Impostores</h2>
       {round.players.map((player, i) => round.cards[i].role === 'impostor' ? <div className="secret" key={player}><p>{player}</p><p className="muted">Dica: {round.cards[i].word}</p></div> : null)}
