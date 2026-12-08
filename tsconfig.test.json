@@ -13,6 +13,7 @@
   },
   "include": [
     "src/game/round.ts",
-    "src/game/collection.ts"
+    "src/game/collection.ts",
+    "src/hidden-pairs/round.ts"
   ]
 }
