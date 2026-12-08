@@ -231,3 +231,21 @@ test('hidden pairs rounds respect every valid player and impostor count', () => 
   assert.deepEqual(validImpostorCounts(5), [1, 3])
   assert.throws(() => createHiddenPairsRound(['A','B','C'], -1, 2), RangeError)
 })
+
+
+test('hidden pairs draws only from chosen themes and respects their capacity', () => {
+  const names = ['Ana', 'Bruno', 'Caio', 'Dani', 'Eva', 'Felipe']
+  const selected = ['Astronomia', 'Instrumentos de corda']
+  let previous = -1
+  for (let i = 0; i < 12; i++) {
+    const round = createHiddenPairsRound(names, previous, 2, selected)
+    assert.ok(selected.includes(round.theme))
+    assert.notEqual(round.packIndex, previous)
+    previous = round.packIndex
+  }
+  const fixed = createHiddenPairsRound(names, -1, 2, ['Astronomia'])
+  assert.equal(createHiddenPairsRound(names, fixed.packIndex, 2, ['Astronomia']).theme, 'Astronomia')
+  assert.deepEqual(validImpostorCounts(6, ['Astronomia']), [2])
+  assert.throws(() => createHiddenPairsRound(names, -1, 4, ['Astronomia']), RangeError)
+  assert.throws(() => createHiddenPairsRound(names, -1, 2, ['Tema inexistente']), RangeError)
+})
