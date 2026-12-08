@@ -46,6 +46,7 @@ export default function App() {
   const [players, setPlayers] = useState<string[]>(loadPlayers)
   const [name, setName] = useState('')
   const [hiddenPairsActive, setHiddenPairsActive] = useState(false)
+  const [selectedMode, setSelectedMode] = useState<"classic" | "pairs">("classic")
   const [error, setError] = useState('')
   const inputRef = useRef<HTMLInputElement>(null)
   const [game, setGame] = useState<GameState>({ phase: 'setup' })
@@ -287,6 +288,14 @@ export default function App() {
           <button className="secondary" type="button" onClick={() => applyUpdate(updateWorker)}>Atualizar</button>
         </div>
       )}
+      <section className="panel" aria-label="Escolha do jogo">
+        <h2>Escolha o jogo</h2>
+        <div className="input-row">
+          <button type="button" className={selectedMode === "classic" ? "primary" : "secondary"} aria-pressed={selectedMode === "classic"} onClick={() => setSelectedMode("classic")}>Impostor Clássico</button>
+          <button type="button" className={selectedMode === "pairs" ? "primary" : "secondary"} aria-pressed={selectedMode === "pairs"} onClick={() => setSelectedMode("pairs")}>Duplas Secretas</button>
+        </div>
+        <p className="muted">{selectedMode === "classic" ? "Descubra quem está blefando." : "Encontre seu parceiro e descubra os impostores. De 3 a 14 jogadores."}</p>
+      </section>
       <section className="panel" aria-labelledby="players-heading">
         <div className="section-heading">
           <h2 id="players-heading">Jogadores</h2>
@@ -347,11 +356,6 @@ export default function App() {
               : `Adicione mais ${missingPlayers} jogadores.`}
         </p>
       </section>
-      <section className="panel">
-        <h2>Duplas Secretas · Experimental</h2>
-        <p className="muted">Encontre seu parceiro e descubra os impostores. De 3 a 14 jogadores.</p>
-        <button type="button" className="primary full-width" disabled={players.length < 3 || players.length > MAX_PAIR_PLAYERS} onClick={() => setHiddenPairsActive(true)}>Jogar Duplas Secretas</button>
-      </section>
       <CategoriesPanel settings={settings} onChange={setSettings} />
       <SettingsPanel settings={settings} collection={collection} onChange={setSettings} />
       <button type="button" className="secondary full-width advanced-toggle" aria-expanded={advancedOpen} aria-controls="advanced-options" onClick={() => setAdvancedOpen(current => !current)}>
@@ -374,9 +378,9 @@ export default function App() {
         </>}
       </section>
       <div className="start-dock">
-        <div className="dock-meta"><span>{players.length} jogadores</span><span>{pool.length} palavras elegíveis</span></div>
-        <button type="button" className="primary full-width start-button" disabled={missingPlayers > 0 || pool.length === 0} onClick={startRound}>
-          Iniciar rodada <span aria-hidden="true">→</span>
+        <div className="dock-meta"><span>{players.length} jogadores</span><span>{selectedMode === "pairs" ? "Duplas Secretas" : pool.length + " palavras elegíveis"}</span></div>
+        <button type="button" className="primary full-width start-button" disabled={missingPlayers > 0 || (selectedMode === "pairs" ? players.length > MAX_PAIR_PLAYERS : pool.length === 0)} onClick={selectedMode === "pairs" ? () => setHiddenPairsActive(true) : startRound}>
+          {selectedMode === "pairs" ? "Iniciar Duplas Secretas" : "Iniciar rodada"} <span aria-hidden="true">→</span>
         </button>
         <VersionFooter />
       </div>
