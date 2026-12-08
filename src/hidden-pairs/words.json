@@ -1,0 +1,386 @@
+[
+  {
+    "theme": "Astronomia",
+    "words": [
+      "Sol",
+      "Lua",
+      "Planeta",
+      "Estrela",
+      "Cometa",
+      "Asteroide"
+    ],
+    "hints": [
+      "Órbita",
+      "Telescópio",
+      "Espaço"
+    ]
+  },
+  {
+    "theme": "Instrumentos de corda",
+    "words": [
+      "Violão",
+      "Guitarra",
+      "Baixo",
+      "Violino",
+      "Harpa",
+      "Violoncelo"
+    ],
+    "hints": [
+      "Cordas",
+      "Afinação",
+      "Melodia"
+    ]
+  },
+  {
+    "theme": "Felinos selvagens",
+    "words": [
+      "Leão",
+      "Tigre",
+      "Onça",
+      "Leopardo",
+      "Guepardo",
+      "Puma"
+    ],
+    "hints": [
+      "Caçador",
+      "Garras",
+      "Felino"
+    ]
+  },
+  {
+    "theme": "Massas",
+    "words": [
+      "Pizza",
+      "Lasanha",
+      "Ravióli",
+      "Espaguete",
+      "Nhoque",
+      "Canelone"
+    ],
+    "hints": [
+      "Massa",
+      "Molho",
+      "Itália"
+    ]
+  },
+  {
+    "theme": "Transporte ferroviário",
+    "words": [
+      "Trem",
+      "Metrô",
+      "Bonde",
+      "Monotrilho",
+      "VLT",
+      "Funicular"
+    ],
+    "hints": [
+      "Trilhos",
+      "Estação",
+      "Passageiros"
+    ]
+  },
+  {
+    "theme": "Praia",
+    "words": [
+      "Onda",
+      "Maré",
+      "Concha",
+      "Areia",
+      "Coral",
+      "Recife"
+    ],
+    "hints": [
+      "Oceano",
+      "Litoral",
+      "Mergulho"
+    ]
+  },
+  {
+    "theme": "Esportes coletivos",
+    "words": [
+      "Futebol",
+      "Basquete",
+      "Vôlei",
+      "Handebol",
+      "Rúgbi",
+      "Hóquei"
+    ],
+    "hints": [
+      "Equipe",
+      "Campeonato",
+      "Placar"
+    ]
+  },
+  {
+    "theme": "Fenômenos meteorológicos",
+    "words": [
+      "Chuva",
+      "Neve",
+      "Granizo",
+      "Neblina",
+      "Geada",
+      "Orvalho"
+    ],
+    "hints": [
+      "Temperatura",
+      "Umidade",
+      "Previsão"
+    ]
+  },
+  {
+    "theme": "Utensílios de cozinha",
+    "words": [
+      "Garfo",
+      "Colher",
+      "Faca",
+      "Espátula",
+      "Concha",
+      "Pegador"
+    ],
+    "hints": [
+      "Utensílio",
+      "Preparo",
+      "Gaveta"
+    ]
+  },
+  {
+    "theme": "Frutas cítricas",
+    "words": [
+      "Laranja",
+      "Limão",
+      "Tangerina",
+      "Toranja",
+      "Lima",
+      "Cidra"
+    ],
+    "hints": [
+      "Casca",
+      "Suco",
+      "Acidez"
+    ]
+  },
+  {
+    "theme": "Cinema",
+    "words": [
+      "Ator",
+      "Diretor",
+      "Roteirista",
+      "Produtor",
+      "Editor",
+      "Figurante"
+    ],
+    "hints": [
+      "Filme",
+      "Gravação",
+      "Créditos"
+    ]
+  },
+  {
+    "theme": "Materiais de escrita",
+    "words": [
+      "Lápis",
+      "Caneta",
+      "Giz",
+      "Marcador",
+      "Lapiseira",
+      "Pincel"
+    ],
+    "hints": [
+      "Traço",
+      "Escrita",
+      "Desenho"
+    ]
+  },
+  {
+    "theme": "Bebidas quentes",
+    "words": [
+      "Café",
+      "Chá",
+      "Chocolate quente",
+      "Cappuccino",
+      "Mate",
+      "Leite"
+    ],
+    "hints": [
+      "Caneca",
+      "Vapor",
+      "Açúcar"
+    ]
+  },
+  {
+    "theme": "Peças de roupa",
+    "words": [
+      "Camisa",
+      "Camiseta",
+      "Casaco",
+      "Blusa",
+      "Colete",
+      "Suéter"
+    ],
+    "hints": [
+      "Tecido",
+      "Armário",
+      "Manga"
+    ]
+  },
+  {
+    "theme": "Animais marinhos",
+    "words": [
+      "Tubarão",
+      "Golfinho",
+      "Baleia",
+      "Raia",
+      "Foca",
+      "Tartaruga marinha"
+    ],
+    "hints": [
+      "Oceano",
+      "Natação",
+      "Superfície"
+    ]
+  },
+  {
+    "theme": "Jogos de mesa",
+    "words": [
+      "Xadrez",
+      "Damas",
+      "Dominó",
+      "Gamão",
+      "Banco Imobiliário",
+      "Ludo"
+    ],
+    "hints": [
+      "Tabuleiro",
+      "Turno",
+      "Peças"
+    ]
+  },
+  {
+    "theme": "Doces de festa",
+    "words": [
+      "Brigadeiro",
+      "Beijinho",
+      "Cajuzinho",
+      "Quindim",
+      "Cocada",
+      "Pé de moleque"
+    ],
+    "hints": [
+      "Açúcar",
+      "Festa",
+      "Sobremesa"
+    ]
+  },
+  {
+    "theme": "Construções",
+    "words": [
+      "Castelo",
+      "Fortaleza",
+      "Palácio",
+      "Torre",
+      "Muralha",
+      "Templo"
+    ],
+    "hints": [
+      "Pedra",
+      "História",
+      "Arquitetura"
+    ]
+  },
+  {
+    "theme": "Ferramentas manuais",
+    "words": [
+      "Martelo",
+      "Alicate",
+      "Chave de fenda",
+      "Serra",
+      "Lima",
+      "Chave inglesa"
+    ],
+    "hints": [
+      "Oficina",
+      "Metal",
+      "Conserto"
+    ]
+  },
+  {
+    "theme": "Calçados",
+    "words": [
+      "Tênis",
+      "Bota",
+      "Sandália",
+      "Chinelo",
+      "Sapato",
+      "Sapatilha"
+    ],
+    "hints": [
+      "Sola",
+      "Caminhada",
+      "Par"
+    ]
+  },
+  {
+    "theme": "Aves",
+    "words": [
+      "Águia",
+      "Falcão",
+      "Coruja",
+      "Gavião",
+      "Urubu",
+      "Condor"
+    ],
+    "hints": [
+      "Penas",
+      "Asas",
+      "Altitude"
+    ]
+  },
+  {
+    "theme": "Legumes e verduras",
+    "words": [
+      "Cenoura",
+      "Beterraba",
+      "Abobrinha",
+      "Berinjela",
+      "Pepino",
+      "Rabanete"
+    ],
+    "hints": [
+      "Horta",
+      "Salada",
+      "Vegetal"
+    ]
+  },
+  {
+    "theme": "Móveis",
+    "words": [
+      "Sofá",
+      "Poltrona",
+      "Cadeira",
+      "Banco",
+      "Pufe",
+      "Banqueta"
+    ],
+    "hints": [
+      "Assento",
+      "Sala",
+      "Conforto"
+    ]
+  },
+  {
+    "theme": "Festas populares",
+    "words": [
+      "Carnaval",
+      "Festa junina",
+      "Réveillon",
+      "Natal",
+      "Halloween",
+      "Páscoa"
+    ],
+    "hints": [
+      "Celebração",
+      "Tradição",
+      "Decoração"
+    ]
+  }
+]
