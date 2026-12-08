@@ -187,3 +187,47 @@ test('related words are skipped only when another unused candidate exists', () =
   const disabled = createRound(players, ['pinguim'], { ...options, pool: items, previousWord: 'pinguim', avoidSimilar: false }, first)
   assert.equal(disabled.entry.word, 'Xadrez')
 })
+
+
+const { createHiddenPairsRound, validImpostorCounts, effectiveImpostorCount } = require('../.test-build/hidden-pairs/round.js')
+const pairPacks = require('../.test-build/hidden-pairs/words.json')
+
+test('hidden pairs catalog has distinct thematic words and hints', () => {
+  assert.ok(pairPacks.length >= 470)
+  const themes = new Set()
+  for (const pack of pairPacks) {
+    assert.ok(!themes.has(pack.theme))
+    themes.add(pack.theme)
+    assert.ok(pack.words.length >= 6)
+    assert.ok(pack.hints.length >= 3)
+    const entries = [...pack.words, ...pack.hints].map(wordKey)
+    assert.equal(new Set(entries).size, entries.length, pack.theme)
+  }
+})
+
+test('hidden pairs rounds respect every valid player and impostor count', () => {
+  for (let n = 3; n <= 14; n++) {
+    const names = Array.from({ length: n }, (_, i) => 'Jogador ' + i)
+    for (const count of validImpostorCounts(n)) {
+      for (let i = 0; i < 8; i++) {
+        const round = createHiddenPairsRound(names, -1, count)
+        assert.equal(round.cards.length, n)
+        const spies = round.cards.filter(c => c.role === 'impostor')
+        assert.equal(spies.length, count)
+        assert.equal(new Set(spies.map(c => c.word)).size, count)
+        const pairs = round.cards.filter(c => c.role === 'pair')
+        const words = new Set(pairs.map(c => c.word))
+        assert.equal(words.size, (n - count) / 2)
+        for (const word of words) assert.equal(pairs.filter(c => c.word === word).length, 2)
+        for (const spy of spies) assert.ok(!words.has(spy.word))
+        assert.ok(names.includes(round.startingPlayer))
+        const next = createHiddenPairsRound(names, round.packIndex, count)
+        assert.notEqual(next.packIndex, round.packIndex)
+      }
+    }
+    assert.equal(effectiveImpostorCount(n, 0), n % 2 ? 1 : 2)
+  }
+  assert.deepEqual(validImpostorCounts(6), [2, 4])
+  assert.deepEqual(validImpostorCounts(5), [1, 3])
+  assert.throws(() => createHiddenPairsRound(['A','B','C'], -1, 2), RangeError)
+})
