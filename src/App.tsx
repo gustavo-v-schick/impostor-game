@@ -16,7 +16,6 @@ import { effectiveImpostorCount } from './hidden-pairs/round'
 import { Spectrum } from './espectro/Spectrum'
 import { GameCatalog } from './GameCatalog'
 import type { GameMode } from './GameCatalog'
-import './catalog.css'
 
 const MIN_PLAYERS = 3
 const MAX_NAME_LENGTH = 40
