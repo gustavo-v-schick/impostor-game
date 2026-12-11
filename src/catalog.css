@@ -19,10 +19,11 @@
 @media(hover:hover){.hub-home a.game-tile:hover,.hub-home button.game-tile:hover{transform:translateY(-3px);filter:brightness(1.12);border-color:var(--tile-accent)}}
 .hub-home .game-tile:focus-visible{outline:3px solid var(--tile-accent);outline-offset:3px}
 
-@media(min-width:480px){.hub-catalog{gap:16px}.hub-home .game-tile{padding:22px;min-height:252px}.hub-home .tile-art{height:112px}@media(prefers-reduced-motion:reduce){.hub-home .game-tile{transition:none}}
+@media(min-width:480px){.hub-catalog{gap:16px}.hub-home .game-tile{padding:22px;min-height:252px}.hub-home .tile-art{height:112px}}
+@media(prefers-reduced-motion:reduce){.hub-home .game-tile{transition:none}}
 
 .hub-home .tile-pairs{background:#3d3042;border-color:#684766;--tile-accent:#f0add4;--tile-muted:#f1dbe8}
-.hub-home .game-tile{width:100%;min-height:220px}
+.hub-home .game-tile{width:100%}
 :root[data-contrast="high"] .hub-home .game-tile{background:var(--panel);border-color:var(--border);--tile-muted:var(--text)}
 :root[data-motion="reduced"] .hub-home .game-tile{transition:none;transform:none}
 .spectrum-screen .game-back{margin-bottom:18px}
