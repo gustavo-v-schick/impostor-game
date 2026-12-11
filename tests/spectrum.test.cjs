@@ -1,0 +1,5 @@
+const test=require('node:test')
+const assert=require('node:assert/strict')
+const {score,nextRound,categories}=require('../.test-build/espectro/rules.js')
+test('scoring boundaries and symmetry',()=>{for(const [d,s] of [[0,4],[5,4],[6,3],[10,3],[11,2],[15,2],[16,0]]){assert.equal(score(50,50+d),s);assert.equal(score(50,50-d),s)}})
+test('round generation excludes previous category',()=>{for(let i=0;i<200;i++){const r=nextRound(0);assert.ok(r.category>0&&r.category<categories.length);assert.ok(Number.isInteger(r.target)&&r.target>=0&&r.target<=100)}})

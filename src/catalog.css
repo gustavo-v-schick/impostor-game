@@ -1,0 +1,37 @@
+/* Hub-only visual identity. The game screens keep their own styles. */
+.hub-home{max-width:640px;min-height:100svh;padding:clamp(30px,7vw,56px) max(16px,env(safe-area-inset-right)) 48px max(16px,env(safe-area-inset-left));background:transparent}
+.hub-hero{margin:0 0 28px;padding:0 2px}
+.hub-brand{font-size:.72rem;letter-spacing:.19em;font-weight:800;color:var(--accent)}
+.hub-hero h1{font-size:clamp(2rem,8vw,3.25rem);letter-spacing:-.055em;line-height:1.12;margin:10px 0 8px;overflow-wrap:anywhere}
+.hub-hero h1 span{color:#a5b4fc}
+.hub-hero p{margin:0;color:var(--muted);font-size:.98rem}
+.hub-catalog{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.hub-home .game-tile{position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:5px;min-width:0;min-height:220px;border:1px solid transparent;border-radius:20px;padding:14px;text-align:left;color:#f8fafc;text-decoration:none;font:inherit;line-height:1.35;overflow:hidden;transition:transform 160ms ease,border-color 160ms ease,filter 160ms ease}
+.hub-home .tile-impostor{background:#30263e;border-color:#4b3b60;--tile-accent:#c7a5ed;--tile-muted:#ddd6e8}
+.hub-home .tile-spectrum{background:#203b42;border-color:#34565d;--tile-accent:#87d5dc;--tile-muted:#c9e0e3}
+.hub-home .tile-art{display:grid;place-items:center;width:100%;height:96px;color:var(--tile-accent);margin-bottom:8px;background:radial-gradient(ellipse at center,color-mix(in srgb,var(--tile-accent) 12%,transparent),transparent 72%)}
+.hub-home .tile-art svg{width:clamp(46px,15vw,70px);height:auto}
+.hub-home .tile-name{font-size:clamp(1rem,4.6vw,1.35rem);font-weight:800;letter-spacing:-.025em;overflow-wrap:anywhere}
+.hub-home .tile-category{font-size:.76rem;color:var(--tile-accent);font-weight:650;overflow-wrap:anywhere}
+.hub-home .tile-players{font-size:.73rem;color:var(--tile-muted);margin-top:auto;padding-top:9px}
+.hub-home .tile-arrow{position:absolute;right:12px;top:10px;color:var(--tile-accent);font-size:1rem}
+.hub-home a.game-tile:active,.hub-home button.game-tile:active{transform:scale(.98)}
+@media(hover:hover){.hub-home a.game-tile:hover,.hub-home button.game-tile:hover{transform:translateY(-3px);filter:brightness(1.12);border-color:var(--tile-accent)}}
+.hub-home .game-tile:focus-visible{outline:3px solid var(--tile-accent);outline-offset:3px}
+
+@media(min-width:480px){.hub-catalog{gap:16px}.hub-home .game-tile{padding:22px;min-height:252px}.hub-home .tile-art{height:112px}@media(prefers-reduced-motion:reduce){.hub-home .game-tile{transition:none}}
+
+.hub-home .tile-pairs{background:#3d3042;border-color:#684766;--tile-accent:#f0add4;--tile-muted:#f1dbe8}
+.hub-home .game-tile{width:100%;min-height:220px}
+:root[data-contrast="high"] .hub-home .game-tile{background:var(--panel);border-color:var(--border);--tile-muted:var(--text)}
+:root[data-motion="reduced"] .hub-home .game-tile{transition:none;transform:none}
+.spectrum-screen .game-back{margin-bottom:18px}
+.spectrum-game{display:flex;flex-direction:column;gap:16px;text-align:center}
+.spectrum-game h1,.spectrum-game p,.spectrum-game h2{margin:0}
+.spectrum-game p{color:var(--muted)}
+.spectrum-game svg{display:block;width:100%;height:auto}
+.spectrum-ends{display:flex;justify-content:space-between;gap:12px;text-align:left}
+.spectrum-ends strong{max-width:48%;overflow-wrap:anywhere}
+.spectrum-ends strong:last-child{text-align:right}
+.spectrum-game input[type=range]{width:100%;min-height:48px;padding:0;accent-color:var(--accent)}
+.spectrum-game label{margin:0}

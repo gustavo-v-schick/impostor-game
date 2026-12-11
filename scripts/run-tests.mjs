@@ -13,7 +13,7 @@ try {
   mkdirSync(directory, { recursive: true })
   writeFileSync(directory + '/package.json', '{"type":"commonjs"}\n')
   const compile = run(['node_modules/typescript/bin/tsc', '-p', 'tsconfig.test.json'])
-  process.exitCode = compile || run(['--test', 'tests/round.test.cjs'])
+  process.exitCode = compile || run(['--test', 'tests/round.test.cjs', 'tests/spectrum.test.cjs'])
 } finally {
   rmSync(directory, { recursive: true, force: true })
 }

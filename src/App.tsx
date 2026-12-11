@@ -13,6 +13,10 @@ import { playSound } from './sound'
 import HiddenPairs, { MAX_PAIR_PLAYERS } from './hidden-pairs/HiddenPairs'
 import PairSettingsPanel, { PairThemesPanel, loadPairSettings, savePairSettings } from './hidden-pairs/PairSettingsPanel'
 import { effectiveImpostorCount } from './hidden-pairs/round'
+import { Spectrum } from './espectro/Spectrum'
+import { GameCatalog } from './GameCatalog'
+import type { GameMode } from './GameCatalog'
+import './catalog.css'
 
 const MIN_PLAYERS = 3
 const MAX_NAME_LENGTH = 40
@@ -51,7 +55,7 @@ export default function App() {
   const [pairSettings, setPairSettings] = useState(loadPairSettings)
   const pairImpostors = effectiveImpostorCount(players.length, pairSettings.impostors, pairSettings.themes)
   useEffect(() => savePairSettings(pairSettings), [pairSettings])
-  const [selectedMode, setSelectedMode] = useState<"classic" | "pairs" | null>(null)
+  const [selectedMode, setSelectedMode] = useState<GameMode | null>(null)
   const [error, setError] = useState('')
   const inputRef = useRef<HTMLInputElement>(null)
   const [game, setGame] = useState<GameState>({ phase: 'setup' })
@@ -185,26 +189,26 @@ export default function App() {
 
   if (selectedMode === null) {
     return (
-      <main ref={screenRef} tabIndex={-1} className="setup setup-home">
-        <header className="home-hero">
-          <div className="brand"><GameMark kind="eye" /><div><p className="eyebrow">JOGOS DE DEDUÇÃO SOCIAL</p><h1>Escolha o jogo<span className="brand-dot">.</span></h1></div></div>
-          <p className="muted">Jogue com amigos usando um único celular.</p>
+      <main ref={screenRef} tabIndex={-1} className="setup hub-home">
+        <header className="hub-hero">
+          <span className="hub-brand">PARTY GAMES</span>
+          <h1>Escolha seu jogo<span>.</span></h1>
+          <p>Um celular. Vários amigos.</p>
         </header>
         {updateWorker && <div className="update-notice"><span>Nova versão disponível.</span><button type="button" className="secondary" onClick={() => applyUpdate(updateWorker)}>Atualizar</button></div>}
-        <section className="panel">
-          <h2>Impostor Clássico</h2>
-          <p className="muted">Uma palavra. Um infiltrado. Descubra quem está blefando.</p>
-          <button type="button" className="primary full-width" onClick={() => setSelectedMode("classic")}>Jogar Impostor Clássico</button>
-        </section>
-        <section className="panel">
-          <h2>Duplas Secretas</h2>
-          <p className="muted">Encontre seu parceiro e descubra os impostores.</p>
-          <button type="button" className="primary full-width" onClick={() => setSelectedMode("pairs")}>Jogar Duplas Secretas</button>
-        </section>
+        <GameCatalog onSelect={setSelectedMode} />
         <VersionFooter />
       </main>
     )
   }
+
+  if (selectedMode === "espectro") return (
+    <main ref={screenRef} tabIndex={-1} className="setup spectrum-screen">
+      <button type="button" className="game-back" onClick={() => setSelectedMode(null)}>← Menu de jogos</button>
+      <Spectrum />
+      <VersionFooter />
+    </main>
+  )
 
   if (hiddenPairsActive) return <HiddenPairs players={players} themes={pairSettings.themes} impostors={pairImpostors} revealRole={pairSettings.revealRole} holdToReveal={pairSettings.holdToReveal} timerSeconds={pairSettings.timerSeconds} reduceMotion={settings.reduceMotion} onExit={() => setHiddenPairsActive(false)} />
 
